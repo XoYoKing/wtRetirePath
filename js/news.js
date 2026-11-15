@@ -77,6 +77,14 @@ const NEWS = {
       "source": "Economy Middle East",
       "pubDate": "2026-06-10",
       "summary": "New GPSSA rules require employers to register insured Emirati employees with the pension fund within days of hiring, tightening compliance and reducing gaps in contribution records; penalties for late registration and delayed payments remain in force from 2025."
+    },
+    {
+      "code": "AE",
+      "title": "UAE pension system upgraded to B grade in 2026 Global Pension Index",
+      "url": "https://gulfbusiness.com/en/2026/uae/uae-pension-system-upgraded-to-b-grade-in-2026-global-pension-index",
+      "source": "Gulf Business",
+      "pubDate": "2026-10-21",
+      "summary": "The UAE’s score in the 2026 Global Pension Index (Marsh/CFA Institute) rose to 70.0 from 64.9 in 2025, lifting its retirement-income system from a C+ to a B grade and earning A grades for adequacy and integrity. GPSSA attributed the gain to the 2023 Federal Decree-Law No. 57, expanded digital services and stronger financial literacy, and noted private-sector coverage of eligible Emiratis reached comprehensive levels by June 2026 (up from 88% in 2022)."
     }
   ],
   "AR": [
@@ -156,6 +164,14 @@ const NEWS = {
       "source": "El Tribuno (Salta)",
       "pubDate": "2026-09-23",
       "summary": "Argentina's ANSeS formalized the October 2026 adjustment for pensions, family allowances and the PUAM at 1.66% based on August INDEC CPI; the guaranteed minimum pension rises to 435,748.51 pesos and the universal pension for the elderly to 348,598.81 pesos, with contribution bases also reset."
+    },
+    {
+      "code": "AR",
+      "title": "Argentina’s retirees get 1.93% raise in November, but economists say it falls short",
+      "url": "https://www.latintimes.com/argentina-november-2026-pension-increase-bonus-600801",
+      "source": "Latin Times",
+      "pubDate": "2026-11-04",
+      "summary": "ANSES applied a 1.93% mobility increase for November 2026 (Resolution 304/2026, published 28 Oct), lifting the minimum haber to 444,158.46 pesos, with a supplementary 70,000-peso bonus (Decree 1296/2026) bringing the minimum total to 514,158.46 pesos. Economists noted the combined package merely tracks inflation under Decreto 274/2024 and does little to repair retirees’ lost purchasing power, with the bonus unchanged since March 2024."
     }
   ],
   "AT": [
@@ -235,6 +251,14 @@ const NEWS = {
       "source": "OECD",
       "pubDate": "2026-02-10",
       "summary": "The OECD 2026 Economic Survey for Austria warns pension spending is among the highest in the OECD and will keep rising to 2035, recommending linking the statutory retirement age to life-expectancy gains, slightly lowering accrual rates and differentiating indexation between low and high pensions."
+    },
+    {
+      "code": "AT",
+      "title": "Austria enacts 2026 pension adjustment law (Pensionsanpassungsgesetz 2026)",
+      "url": "https://www.parlament.gv.at/dokument/XXVIII/A/473/imfname_1712280.pdf",
+      "source": "Austrian Parliament",
+      "pubDate": "2026-01-01",
+      "summary": "The Pensionsanpassungsgesetz 2026 sets the 2026 pension increase at 2.7% for total pension income up to EUR 2,500 per month and a flat EUR 67.50 for amounts above, with supplementary allowances also up 2.7% (average rise 2.25%). It also raises the corridor-pension entry age from 62 to 63, introduces the Teilpension (partial pension), and caps the first-year adjustment at 50% of the factor for new pensioners."
     }
   ],
   "AU": [
@@ -402,7 +426,14 @@ const NEWS = {
       "pubDate": "2026-08-13",
       "summary": "Prime Minister's adviser Rashed Al Mahmud Titumir called on local and international NGOs to enrol eligible staff in the Progoti scheme. The National Pension Authority is developing a Shariah-compliant pension option with ADB support and aims to cover at least one member of each of the country's nearly 40 million families by 2030."
     },
-
+    {
+      "code": "BD",
+      "title": "Bangladesh pushes banks to enroll employees in Universal Pension’s Progoti scheme",
+      "url": "https://www.bssnews.net/news/392156/print",
+      "source": "BSS (Bangladesh Sangbad Sangstha)",
+      "pubDate": "2026-06-03",
+      "summary": "A Finance Division review meeting chaired by Financial Institutions Secretary Nazma Mobarek urged scheduled banks to enroll officers and staff in the Progoti Scheme under the Universal Pension Scheme. As of 30 May 2026 some 377,930 people had registered across four schemes with deposits near Tk260 crore and investments Tk286 crore; the National Pension Authority has signed MoUs with 48 banks, and the government targets at least one member per family by 2030."
+    }
   ],
   "BE": [
     {
@@ -481,6 +512,14 @@ const NEWS = {
       "source": "The Brussels Times",
       "pubDate": "2026-05-29",
       "summary": "Belgium's federal parliament approved a contested package including the centenindex, which fully indexes only the first 2,000 euros of pensions and benefits from June 2026 and again in 2028, plus a 2027 pension reform cutting payouts for early retirees short on career years and rewarding work beyond retirement age."
+    },
+    {
+      "code": "BE",
+      "title": "EU Country Report: Belgium tables 2026 pension reform draft law",
+      "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/country-report-belgium_en",
+      "source": "European Commission",
+      "pubDate": "2026-03-15",
+      "summary": "The European Commission’s 2026 Country Report notes that, following Council of Ministers approval, a draft law reforming Belgium’s pension system was submitted to Parliament in March 2026. It would replace the 2024 bonus system with a bonus-malus, increase the weight of effectively worked periods, further harmonise the civil-service scheme with the general system, and phase out favourable special-regime conditions, cutting the projected 2024-2070 pension-expenditure rise by 1.3 pps of GDP."
     }
   ],
   "BG": [
@@ -561,8 +600,15 @@ const NEWS = {
       "source": "BTA (Bulgarian News Agency)",
       "pubDate": "2026-07-07",
       "summary": "From 7 July 2026 Bulgaria began paying pensions indexed 7.8% under the Swiss rule for all retirement pensions granted by end-2025; the minimum old-age pension rose from 322.37 to 347.51 euros and the social old-age pension to 183.81 euros."
+    },
+    {
+      "code": "BG",
+      "title": "Bulgaria ends 30-euro Covid supplement as 7.8% pension increase takes effect",
+      "url": "https://bnrnews.bg/en/post/484663/pensions-in-bulgaria-will-increase-by-78percent-from-july",
+      "source": "Bulgarian National Radio",
+      "pubDate": "2026-07-01",
+      "summary": "From 1 July 2026 Bulgaria discontinued the separate EUR 30.68 “Covid supplement” for newly granted work-related pensions while all labour pensions awarded through end-2025 rose 7.8% under the Swiss-rule formula. The minimum old-age pension rose from EUR 322.37 to EUR 347.51; the social old-age pension also increased 7.8%, and payments for post-office recipients ran 7-20 July."
     }
-
   ],
   "BH": [
     {
@@ -642,8 +688,15 @@ const NEWS = {
       "source": "LexisNexis / Gulf Digital News",
       "pubDate": "2026-10-19",
       "summary": "Bahrain's King issued Decree-Law No. 44/2026 inserting Article 19 bis into the Social Insurance Law, setting a minimum contribution base decided by Cabinet for old-age, disability and death branches, applicable to first-time insureds to curb low contributions against minimum pension payouts."
+    },
+    {
+      "code": "BH",
+      "title": "Bahrain Shura committee recommends rejecting pension-age extension bills",
+      "url": "https://www.lexismiddleeast.com/news/2026-11-13_9/en",
+      "source": "Lexis Middle East",
+      "pubDate": "2026-11-13",
+      "summary": "The Shura Council’s services committee recommended rejecting three parliamentary proposals to extend pension eligibility ages for survivors (child limit 22 to 24; student limit 26 to 28), citing risks to the financial sustainability and actuarial balance of retirement funds. SIO data showed expenditure still exceeding revenues in 2024, and officials warned longer inherited benefits could deter young people from joining the workforce."
     }
-
   ],
   "BR": [
     {
@@ -722,8 +775,15 @@ const NEWS = {
       "source": "Diário de Pernambuco",
       "pubDate": "2026-01-12",
       "summary": "A joint ministry portaria published 12 Jan 2026 set the INSS benefit ceiling at 8,475.55 reais (up 3.90% on 2025 INPC) and the minimum benefit at 1,621 reais (tracking the new minimum wage, a 6.79% rise). Benefits above the minimum are corrected 3.9% (pro-rated for those granted during 2025)."
+    },
+    {
+      "code": "BR",
+      "title": "Brazil’s STF ends minimum-age requirement for special INSS retirement",
+      "url": "https://www.mixvale.com.br/2026/10/18/aposentadoria-especial-do-inss-deixa-de-exigir-idade-minima-de-55-58",
+      "source": "Mix Vale",
+      "pubDate": "2026-10-02",
+      "summary": "On 2 October 2026 the Supreme Federal Court (STF) published the ADI 6309 ruling (6-5) ending the minimum-age thresholds (55/58/60) for special INSS retirement for health-harming work, requiring only the contribution and exposure periods. The court upheld the 60% calculation formula and the ban on converting special to ordinary time after Nov 2019; the vote concluded the plenary on 3 June 2026."
     }
-
   ],
   "BW": [
     {
@@ -803,8 +863,15 @@ const NEWS = {
       "source": "NA (Botswana)",
       "pubDate": "2026-07-15",
       "summary": "Botswana's largest fund, the BPOPF, says it has reached a 46.21% onshore allocation and expects 47% of assets invested domestically by end-2026, on track for NBFIRA's PFR2 localisation ladder of 44% in 2025, 47% in 2026 and 50% in 2027."
+    },
+    {
+      "code": "BW",
+      "title": "BPOPF accelerates service drive and onshore investment push",
+      "url": "https://dailynews.gov.bw/news-detail/90665",
+      "source": "Daily News (Botswana)",
+      "pubDate": "2026-08-15",
+      "summary": "The Botswana Public Officers Pension Fund unveiled its 2026-2027 priorities: faster benefit payouts (97.76% service score at Dec 2025), a mobile app, online projection tool and eKYC, plus deeper domestic investment to meet the Retirement Funds Act’s onshore targets (44% by end-2025, 47% by end-2026, 50% by end-2027). Assets under management reached about P128 billion (up 10.2% in FY2026)."
     }
-
   ],
   "CA": [
     {
@@ -883,8 +950,15 @@ const NEWS = {
       "source": "Government of Canada",
       "pubDate": "2026-10-28",
       "summary": "Old Age Security and the Guaranteed Income Supplement increased 1.4% for the Oct-Dec 2026 quarter (after a 1.2% rise in the prior quarter), first paid 28 Oct 2026. Maximum OAS is 762.50 dollars/month at 65-74 and 838.75 dollars at 75+, GIS up to 1,138.90 dollars for a single pensioner; CPP is adjusted annually each January."
+    },
+    {
+      "code": "CA",
+      "title": "National Seniors Day 2026: CPP turns 60 as OAS nears 75th anniversary",
+      "url": "https://pensioncanada.ca/?p=2915",
+      "source": "Pension Canada",
+      "pubDate": "2026-10-01",
+      "summary": "On 1 October 2026 Canada marked the 15th National Seniors Day and the Canada Pension Plan’s 60th anniversary (launched 1966); OAS heads toward its 75th in 2027. OAS rose 1.4% for the Oct-Dec 2026 quarter (the largest quarterly increase of the year, 3.0% over 12 months); CPP was indexed +2.0% in January 2026, with YMPE at CAD 74,600 and YAMPE at 85,000."
     }
-
   ],
   "CH": [
     {
@@ -963,9 +1037,15 @@ const NEWS = {
       "source": "Bluewin (Switzerland)",
       "pubDate": "2026-10-20",
       "summary": "A mandatory referendum on 29 November 2026 will decide whether to raise VAT (standard 8.1% to 8.5%, hotel rate 3.8% to 4%) to co-finance the new 13th AHV pension; the first extra monthly payment lands in December 2026 regardless, with about 2.5 million pensioners affected."
+    },
+    {
+      "code": "CH",
+      "title": "Swiss voters to decide on VAT hike to fund 13th AHV pension",
+      "url": "https://swissobserver.ch/news/switzerland-vote-vat-13th-pension/",
+      "source": "Swiss Observer",
+      "pubDate": "2026-10-25",
+      "summary": "Swiss voters will vote on 29 November 2026 on raising VAT by 0.4 points (standard 8.1% to 8.5%, hotel 3.8% to 4%, reduced 2.6% unchanged) to help fund the 13th AHV pension, first paid December 2026. An SRG/gfs.bern poll (5-18 Oct) found 49% opposed and 46% in favour; a “No” would not stop the payment but would force a new financing solution as AHV reserves fall."
     }
-
-
   ],
   "CL": [
     {
@@ -1044,8 +1124,15 @@ const NEWS = {
       "source": "The Rio Times",
       "pubDate": "2026-09-01",
       "summary": "Chile's pension regulator (SP) issued Resolution 1195 on 1 September 2026, replacing the A to E funds with ten life-cycle generational funds, repealing the minimum-return rule and widening performance bands; managers must file initial allocations by 1 March 2027 and the regime takes effect 1 April 2027."
+    },
+    {
+      "code": "CL",
+      "title": "Chile widens pension fund investment flexibility in final rules",
+      "url": "https://www.bloomberg.com/news/articles/2026-09-02/chile-widens-pension-funds-investment-flexibility-in-final-rules",
+      "source": "Bloomberg",
+      "pubDate": "2026-09-02",
+      "summary": "Chile’s pension regulator (SP) published the final version of a new AFP investment regime, giving managers greater asset-allocation flexibility and wider performance-deviation bands than the July draft. The rules create 10 lifecycle generational funds (members up to 35 through over 75) and take effect April 2027; AFPs manage almost USD 250 billion."
     }
-
   ],
   "CN": [
     {
