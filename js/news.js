@@ -1211,6 +1211,13 @@ const NEWS = {
       "source": "Dalian News (大连新闻)",
       "pubDate": "2026-10-12",
       "summary": "Dalian's HRSS bureau explained that, under the incremental reform effective 1 Jan 2025, a male worker's statutory retirement age had progressed to 60 years and 6 months by October 2026; the minimum contribution period stays 15 years through 2029 and then rises 6 months yearly from 2030 toward 20 years, with voluntary early or delayed retirement of up to 3 years."
+    },
+    {
+      "title": "China's State Council holds themed study on building a multi-tier social security system",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/SYtupianxinwen/202611/t20261113_599279.html",
+      "source": "Ministry of Human Resources and Social Security (Xinhua)",
+      "pubDate": "2026-11-12",
+      "summary": "Premier Li Qiang chaired the State Council's 22nd themed study session on 12 November 2026 on improving and tightening the multi-tier social security system. The meeting pledged to expand enterprise annuity coverage, raise the attractiveness of the personal pension scheme, steadily advance long-term care insurance, improve social security for flexible workers, and refine nationwide pooling of employee basic pensions, while strengthening fund sustainability and updating related laws."
     }
   ],
   "CO": [
@@ -1290,8 +1297,14 @@ const NEWS = {
       "source": "International Business Times (Colombia)",
       "pubDate": "2026-10-15",
       "summary": "Colombia's Finance Ministry opened a fiscal-impact proceeding on 15 October 2026 arguing implementation of Law 2381 could require nearly 5 trillion pesos not in the 2027 budget; the court gave 30 working days to substantiate, while Colpensiones separately seeks to delay the effective date to 1 April 2028."
+    },
+    {
+      "title": "Colombia's lower house clears final legislative hurdle for pension reform",
+      "url": "https://www.usnews.com/news/world/articles/2026-10-28/colombias-lower-house-rejects-changes-to-pension-reform-articles",
+      "source": "Reuters / U.S. News",
+      "pubDate": "2026-10-28",
+      "summary": "Colombia's lower house on 28 October 2026 rejected changes to articles of the 2024 pension reform returned by the Constitutional Court over a procedural flaw, leaving the Senate-approved version intact. The reform keeps the retirement age at 62 for men and 57 for women, requires those earning up to 2.3 times the minimum wage to contribute to state-run Colpensiones, and provides a monthly payment of about USD 75 for poorer elderly who never contributed. The court must now confirm the flaw was corrected; the law is set to take effect on 1 April 2027."
     }
-
   ],
   "CY": [
     {
@@ -1450,8 +1463,14 @@ const NEWS = {
       "source": "Radio Prague International",
       "pubDate": "2026-01-05",
       "summary": "From 1 January 2026 Czech employers must contribute 4% of gross pay into supplementary pension savings (DPS) for employees in category-three high-risk jobs who work at least three qualifying shifts a month, letting them retire early without penalising the state pension."
+    },
+    {
+      "title": "Czechia advances Better Pension Savings reform through second reading",
+      "url": "https://www.pensionpolicyinternational.com/the-czech-republic-prepares-a-reform-to-prompt-parents-to-start-saving-for-their-childrens-retirement",
+      "source": "Pension Policy International",
+      "pubDate": "2026-11-06",
+      "summary": "The Czech Chamber of Deputies completed the second reading on 6 November 2026 of the 'Better Pension Savings' bill (Lepsi penzijko), approved by government on 24 August and now in its final stage. The reform would lower the minimum monthly contribution qualifying for state support to CZK 100 for under-18s, raise the state subsidy rate for under-30s from 20% to 40%, allow those up to 36 to withdraw up to a third of their own contributions after ten years, introduce life-cycle investing, and cap annual management fees at 0.5%."
     }
-
   ],
   "DE": [
     {
@@ -1530,6 +1549,13 @@ const NEWS = {
       "source": "Le Monde",
       "pubDate": "2026-06-27",
       "summary": "A panel of experts proposed shifting the pay-as-you-go system toward a Swedish-style mandatory funded pillar: all insured workers would contribute from 0.5% of gross salary (rising to 2% by 2031), invested in capital markets; Chancellor Merz pledged to adopt all 33 commission proposals by end-2026."
+    },
+    {
+      "title": "Germany's pension system undergoes reform as contribution rate holds at 18.6% in 2026",
+      "url": "https://www.deutschland.de/en/topic/life/german-pension-system-reforms",
+      "source": "deutschland.de",
+      "pubDate": "2026-10-15",
+      "summary": "An official overview notes the statutory contribution rate is 18.6% of gross salary in 2026, with tax revenue covering an estimated EUR 127 billion of pension costs. The pension level of 48% is guaranteed by law until 2031, and by 2035 one in four people is expected to be 67 or older. A government-appointed commission proposed 33 measures in June 2026, including a Swedish-style capital-funded supplement rising to 2% of gross pay and linking the retirement age to life expectancy, which could reach 67.5 by 2041."
     }
   ],
   "DK": [
@@ -2006,6 +2032,13 @@ const NEWS = {
       "source": "ABG France",
       "pubDate": "2026-01-01",
       "summary": "The 2026 LFSS suspends the 2023 pension reform (legal age frozen at 62y9m until 2028, effective for pensions from 1 Sept 2026) and, from 1 Jan 2027, overhauls rules combining pension receipts with work income; it also raises the CSG rate on capital income from 9.2% to 10.6%."
+    },
+    {
+      "title": "France's Agirc-Arrco supplementary pensions rise 1.4% from 1 November 2026",
+      "url": "https://www.wherewework.com/fr/en/news-articles/agirc-arrco-pension-rise-november-2026-below-inflation-549",
+      "source": "Where We Work",
+      "pubDate": "2026-10-14",
+      "summary": "The Agirc-Arrco board decided on 14 October to raise all complementary pensions by 1.4% from 1 November 2026, benefiting about 14 million former private-sector employees. The service value rises from EUR 1.4386 to EUR 1.4587 per point, with first payments on 2 November. The increase trails INSEE's roughly 2% inflation forecast and follows a freeze in 2025; the scheme holds more than EUR 90 billion in reserves, about ten months of payments."
     }
   ],
   "GB": [
@@ -2244,8 +2277,14 @@ const NEWS = {
       "source": "Zepos & Yannopoulos",
       "pubDate": "2026-09-08",
       "summary": "Greece's new Law 5327/2026, published in the Government Gazette on 28 August 2026, modernises the second-pillar occupational pension system. It introduces Open Occupational Pension Funds (Open TEA) and Group Occupational Retirement Insurance Products (OAPES), makes contributions fully tax-deductible (up to EUR 35,000 a year for the self-employed and 35% of income for employees), and guarantees free portability of vested rights between providers."
+    },
+    {
+      "title": "Greece to pay EUR 400 annual pension supplement to some 2.2 million retirees on 30 November",
+      "url": "https://greekcitytimes.com/2026/10/25/400-euro-pensioner-payment-who-qualifies",
+      "source": "Greek City Times",
+      "pubDate": "2026-10-25",
+      "summary": "Greece will pay a EUR 400 annual supplement to pensioners on 30 November 2026, up from EUR 250 last year, with about 2.2 million people expected to receive it. For the first time there are no income or property tests; eligibility requires being 65 and over by end-2025, with separate rules for survivor pensioners and people with disabilities. The measure costs about EUR 879 million a year. A general pension increase of around 3% is expected in December, and the 2027 budget will end offsets against personal differences for 670,000 retirees."
     }
-
   ],
   "HK": [
     {
@@ -2562,8 +2601,14 @@ const NEWS = {
       "source": "Asia-Pacific Solidarity Network (Jakarta Globe)",
       "pubDate": "2026-07-28",
       "summary": "Indonesia's BPJS Ketenagakerjaan paid 2 million Old-Age Security (JHT) claims worth IDR 30 trillion ($1.7 billion) in the first half of 2026, up 22.6% year-on-year, while stressing the rise was not mainly driven by layoffs. The agency also paid Job Loss Insurance (JKP) benefits of IDR 602.67 billion to more than 44,000 workers in the same period."
+    },
+    {
+      "title": "Indonesia's new manpower law takes effect, reshaping retirement-age rules",
+      "url": "https://mamsolutions.net/insights/retirement-age-in-indonesia",
+      "source": "MAM Corporate Solutions",
+      "pubDate": "2026-10-28",
+      "summary": "Indonesia's Law No. 27 of 2026 on manpower protection took effect on 28 October 2026, revoking the 2003 Manpower Law. For private employees the retirement age is now set by employment contracts, company regulations or collective agreements. The state pension (JP) starts at 59 from January 2025 and 60 from 2028 after 15 years of contributions, while old-age savings (JHT) are paid from the documented retirement age or 56. The JP wage ceiling rose to IDR 11,086,300 in March 2026."
     }
-
   ],
   "IE": [
     {
@@ -2802,6 +2847,13 @@ const NEWS = {
       "source": "CNBC TV18",
       "pubDate": "2026-08-05",
       "summary": "The EPFO had received 15.24 lakh higher-pension claims (based on higher wages) with 11,595 pending as of 8 May 2026 and 1.49 lakh Pension Payment Orders issued; EPS had 85.85 lakh pensioners as of 31 March 2026. New EPF withdrawal rules set 12-month and 36-month waiting periods."
+    },
+    {
+      "title": "India fixes EPS pensionable wage ceiling at INR 15,000 under new 2026 scheme",
+      "url": "https://www.scconline.com/blog/post/2026/10/17/employees-pension-scheme-2026-wage-ceiling-fixed-at-15000",
+      "source": "SCC Online",
+      "pubDate": "2026-10-17",
+      "summary": "On 15 October 2026 India's Ministry of Labour and Employment notified an amendment to the Employees' Pension Scheme, 2026, fixing the pensionable wage ceiling at INR 15,000 a month for contribution purposes, deemed effective from 17 September. Separately the mandatory EPF wage ceiling was raised from INR 15,000 to INR 25,000, bringing over 5.1 million additional employees into EPF, EPS and EDLI coverage, with employer EPS contributions at 8.33% capped at INR 2,083 a month."
     }
   ],
   "IS": [
@@ -3039,6 +3091,13 @@ const NEWS = {
       "source": "Asahi Shimbun",
       "pubDate": "2026-11-20",
       "summary": "From December 2026 the iDeCo personal pension raises the eligible joining age from under 65 to under 70 and lifts contribution caps: self-employed to 75,000 yen/month (from 68,000) and employees without a corporate plan to 62,000 yen/month (from 23,000); from January 2026 the interval rule for lump-sum withdrawals was lengthened from 5 to 10 years."
+    },
+    {
+      "title": "Japan's GPIF posts first quarterly loss in six quarters as foreign bonds slide",
+      "url": "https://tankiji.com/en/western-media-japan-20261107-gpif-quarterly-loss",
+      "source": "Tankiji (citing Bloomberg)",
+      "pubDate": "2026-11-06",
+      "summary": "The Government Pension Investment Fund reported a JPY 5.25 trillion investment loss (-1.65%) for the July-September 2026 quarter, its first loss in six quarters, driven by a 6.52% drop in foreign bonds that accounted for more than 99% of the loss. Japanese equities gained 3.71%, the only major asset class in positive territory. Assets under management stood at JPY 314.39 trillion at end-September, with allocations near the 25% target across all four asset classes, signalling no major policy portfolio revision."
     }
   ],
   "KE": [
@@ -3279,6 +3338,13 @@ const NEWS = {
       "source": "Seoul Economic Daily",
       "pubDate": "2025-12-31",
       "summary": "From 2026 the National Pension premium rate rises from 9% to 9.5% (and by 0.5pp yearly to 13% by 2033) while the nominal income replacement rate rises from 41.5% to 43%; the reform also expands childbirth and military-service contribution credits and enshrines the state's obligation to pay benefits."
+    },
+    {
+      "title": "South Korea pension forum: maintaining 43% replacement would need 21.2% contribution rate",
+      "url": "https://news.jkn.co.kr/post/1021273",
+      "source": "JaeGyeong Ilbo",
+      "pubDate": "2026-10-28",
+      "summary": "At a National Assembly pension reform forum on 28 October 2026, analysts said a 21.2% contribution rate would be needed to balance the fund while maintaining the 43% income replacement rate. The National Assembly Budget Office projects the National Pension turning to deficit by 2050 and the reserve fund being depleted by 2069 under the current system. The National Pension Research Institute said in July that the current reform alone cannot resolve depletion concerns and called for additional fiscal stabilisation measures."
     }
   ],
   "KW": [
@@ -4631,8 +4697,14 @@ const NEWS = {
       "source": "Inland Revenue (New Zealand)",
       "pubDate": "2026-04-01",
       "summary": "New Zealand's KiwiSaver default employee and employer contribution rates rose from 3% to 3.5% on 1 April 2026 and will reach 4% on 1 April 2028. From April 2026, 16- and 17-year-olds qualify for employer contributions, while the government contribution was halved to 25 cents per dollar (max NZD 260.72) from July 2025."
+    },
+    {
+      "title": "New Zealand's ACT party proposes scrapping KiwiSaver investment tax in election pitch",
+      "url": "https://thegist.co.nz/?p=26961",
+      "source": "The Gist",
+      "pubDate": "2026-10-04",
+      "summary": "At its 4 October 2026 campaign launch, New Zealand's ACT party proposed abolishing tax on KiwiSaver investment earnings while ending the annual government contribution of up to NZD 260.72 for members receiving employer contributions, a net cost of about NZD 2.4 billion over four years. The plan contrasts with National's pledge to make KiwiSaver compulsory from July 2028 with rates rising to 6% each by 2032, and Labour's proposal to raise compulsory employer contributions to 6%. The default employee and employer rate rose to 3.5% on 1 April 2026."
     }
-
   ],
   "OM": [
     {
@@ -5901,6 +5973,13 @@ const NEWS = {
       "source": "Securities and Exchange Commission (Thailand)",
       "pubDate": "2026-09-11",
       "summary": "Thailand's SEC sought public comments until 11 October 2026 on a draft ministerial regulation requiring provident fund articles to include member-information disclosure to asset managers and higher voting thresholds for changes that materially affect members' benefits, with a one-year transition for existing funds."
+    },
+    {
+      "title": "Thailand's Government Pension Fund pushes scale, governance and informal-worker coverage",
+      "url": "https://www.nationthailand.com/business/tech/40072477",
+      "source": "The Nation Thailand",
+      "pubDate": "2026-10-17",
+      "summary": "At the IMF-World Bank Annual Meetings in Bangkok on 17 October, Thailand's Government Pension Fund secretary-general Soraphol Tulayasathien urged larger, independently governed pension funds that put retirees first, plus shared investment platforms and targeted incentives for women and informal workers. The GPF, founded after the 1997 crisis, serves about 1.3 million civil servants and manages roughly USD 45 billion split broadly evenly between domestic and global assets, and is seeking legal changes to allow more global diversification of its reserve fund."
     }
   ],
   "TN": [
