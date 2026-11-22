@@ -1635,8 +1635,14 @@ const NEWS = {
       "source": "The Copenhagen Post",
       "pubDate": "2026-10-21",
       "summary": "Denmark's government abandoned its plan to tighten senior pension (seniorpension) eligibility after parties to the 2019 agreement invoked their veto; the proposal would have assessed work capacity against all jobs and aimed to save 800 million kroner by 2030, while the separate Arne early-retirement pension rises about 3,000 kroner a month."
+    },
+    {
+    "title": "Denmark's ATP Faces Criticism Over US Custodian Bank as Pension Funds Rethink Geopolitical Risk",
+    "url": "https://amwatch.com/AMNews/Pension/article19810040.ece",
+    "source": "AMWatch",
+    "pubDate": "2026-11-06",
+    "summary": "Denmark's statutory supplementary pension fund ATP uses US bank BNY as custodian for its securities, drawing criticism from actuaries who argue it should switch to a European provider given geopolitical tensions. ATP counters that European custodians also rely on local sub-custodians and central securities depositories, so changing the custodian's domicile would not remove the underlying dependencies. Pension fund Pædagogernes Pension is moving from J.P. Morgan to BNP Paribas to reduce US operational reliance."
     }
-
   ],
   "EE": [
     {
@@ -1715,6 +1721,13 @@ const NEWS = {
       "source": "ERR News (Estonia)",
       "pubDate": "2026-03-13",
       "summary": "From 1 April 2026 Estonia indexed state pensions by 5.3%, lifting the average old-age pension to 860 euros a month and the national pension to 414.10 euros, affecting about 328,000 pensioners; the tax-free threshold for pensioners stays at 776 euros a month."
+    },
+    {
+    "title": "Estonia Funded Pension Amendments Take Effect 1 November with Early Withdrawal Limited to Once",
+    "url": "https://kpmg.com/ee/en/insights/2026/11/infocourier-october-2026.html",
+    "source": "KPMG Estonia",
+    "pubDate": "2026-11-01",
+    "summary": "Amendments to Estonia's Funded Pensions Act and Taxation Act, adopted by the Riigikogu on 30 September, entered into force on 1 November 2026. The waiting period to rejoin the second pillar after leaving falls from 10 to 5 years, the right to withdraw early is limited to once instead of twice, and partial withdrawals become available from 1 January 2028. Any future cut in the social tax share routed to the second pillar must be adopted at least five years before it takes effect."
     }
   ],
   "EG": [
@@ -1873,6 +1886,13 @@ const NEWS = {
       "source": "SUR in English",
       "pubDate": "2026-09-25",
       "summary": "Social Security paid 10.5 million pensions in September 2026 at a cost of 14.5 billion euros (up 6.3% year-on-year); the average retirement pension reached 1,576 euros/month (+4.5%). Contributory pensions were revalued 2.7% for 2026 and minimum pensions by over 7%, while the standard retirement age is 66y10m, rising to 67 in 2027."
+    },
+    {
+    "title": "Spain Cabinet Starts Fast-Track Process to Revalue Pensions in 2027",
+    "url": "https://www.inclusion.gob.es/en/w/el-consejo-de-ministros-da-el-primer-paso-para-la-revalorizacion-de-las-pensiones-en-2027",
+    "source": "Spain Ministry of Inclusion",
+    "pubDate": "2026-11-13",
+    "summary": "Spain's Council of Ministers approved an agreement on 13 November to urgently process the Royal Decree on Maintaining Pension Purchasing Power, starting the 2027 revaluation. Under Law 21/2021 the increase equals average CPI between December 2025 and November 2026, with the figure due on 27 November and expected near 3.6 percent; minimum and non-contributory pensions will rise faster. The government reported the average retirement pension has climbed 44.5 percent since 2018 to 1,576 euros, while the reserve fund has recovered above 20 billion euros."
     }
   ],
   "FI": [
@@ -2118,6 +2138,13 @@ const NEWS = {
       "source": "GOV.UK",
       "pubDate": "2026-01-26",
       "summary": "The Government Actuary's report on the draft 2026 up-rating order confirms the Triple Lock lifts the new State Pension by 4.8% in April 2026 (to 241.30 pounds/week), with projections showing further indexed rises through 2030 before the statutory 2.5% floor would dominate."
+    },
+    {
+    "title": "UK Autumn Budget 2026 Introduces Pension Tax Allowance for Low-Income Retirees",
+    "url": "https://www.linklaters.com/insights/blogs/pensionlinks/2026/november/autumn-budget-2026-implications-for-pension-schemes",
+    "source": "Linklaters",
+    "pubDate": "2026-11-18",
+    "summary": "Chancellor John Healey's Autumn Budget 2026 introduced a new Pension Tax Allowance running from 6 April 2027 to 5 April 2030, so pensioners whose total income does not exceed the full new State Pension pay no income tax, with a taper above that level. The budget removed the two-year rule for tax-free death benefits from 28 October 2026, eased the serious ill-health lump-sum test, and confirmed the Pensions Commission final report will appear in February 2027. The 268,000 pounds tax-free lump sum entitlement was left intact."
     }
   ],
   "GH": [
@@ -2363,8 +2390,14 @@ const NEWS = {
       "source": "Mandatory Provident Fund Schemes Authority (Hong Kong)",
       "pubDate": "2026-09-01",
       "summary": "Hong Kong's MPF assets exceeded HK$1.5 trillion as at the end of March 2026, and annual total contributions reached HK$91.23 billion in 2025-26. All 24 MPF schemes had completed migration to the centralised eMPF Platform by April 2026, covering more than 280,000 employers and nearly 5 million members."
+    },
+    {
+    "title": "Hong Kong Gazettes MPF Amendment Bill 2026 with Two-Tier Surcharge and Trustee Penalties",
+    "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-gazettes-bill-to-penalise-employers-for-late-MPF-p-2859cf",
+    "source": "China Labour Bulletin",
+    "pubDate": "2026-11-13",
+    "summary": "The Hong Kong SAR government gazetted the Mandatory Provident Fund Schemes (Amendment) Bill 2026 on 13 November, proposing a 10 percent second-tier surcharge on arrears still unpaid 120 days after the contribution day, on top of the existing 5 percent first tier. The MPFA could fine non-compliant trustees up to HK$10 million or three times any gain or loss avoided, disclose enforcement actions publicly and discipline intermediaries. The bill is scheduled for first reading in the Legislative Council on 25 November."
     }
-
   ],
   "HR": [
     {
@@ -2687,8 +2720,14 @@ const NEWS = {
       "source": "CCPC (Competition and Consumer Protection Commission)",
       "pubDate": "2026-08-04",
       "summary": "Ireland's auto-enrolment pension, MyFutureFund, launched on 1 January 2026, automatically enrols eligible employees, with contributions of 1.5% each from employee and employer and a 0.5% state top-up (2026-28). The CCPC noted the opt-out window opens after six months, but contributions are matched and grow through compounding, urging workers to weigh the long-term gain before leaving."
+    },
+    {
+    "title": "Ireland Budget 2027 Raises State Pension Above 300 Euros a Week for First Time",
+    "url": "https://www.zurich.ie/blog/pension-changes-2027",
+    "source": "Zurich Ireland",
+    "pubDate": "2026-11-10",
+    "summary": "Budget 2027 raises Ireland's maximum contributory State Pension by 10 euros a week to 309.30 euros from 1 January 2027, the first time it passes 300 euros. The Standard Fund Threshold rises to 2.4 million euros while pension contribution tax relief stays unchanged. My Future Fund, the auto-enrolment scheme, is provisioned for about 835,000 workers in 2027. A new Investment Account opens on 1 July 2027, capped at 12,000 euros a year with the first 50,000 euros tax-free."
     }
-
   ],
   "IL": [
     {
@@ -2767,8 +2806,14 @@ const NEWS = {
       "source": "Bituach Leumi (National Insurance Institute)",
       "pubDate": "2026-01-15",
       "summary": "Israel's National Insurance indexed CPI-linked benefits for 2026: the basic old-age pension rose by 2.4% to NIS 1,838 a month for an individual and NIS 2,762 for a couple, with an 80-plus age increment of NIS 103, while a seniority bonus can lift the individual amount to about NIS 2,757."
+    },
+    {
+    "title": "Israel Regulator Warns Against Pension Contribution Cuts as Surplus Debate Grows",
+    "url": "https://www.wireisrael.com/news/israel-pension-system-regulator-08",
+    "source": "Wire Israel",
+    "pubDate": "2026-11-09",
+    "summary": "Israel's Capital Market, Insurance and Savings Authority Commissioner Amit Gal warned at a Tel Aviv financial conference against lowering mandatory pension contributions, saying the system's strong real returns were built through years of deliberate reform and that short-term changes could undermine retirement security. He also opposed folding savings arrangements into ordinary investment accounts and flagged oversight gaps in nonbank trading accounts and the fast-growing hedge fund sector. The Finance Ministry separately said it has no plan to change the return-guarantee mechanism, which has accumulated about 30 billion shekels in surplus."
     }
-
   ],
   "IN": [
     {
@@ -2933,6 +2978,13 @@ const NEWS = {
       "source": "European Pensions",
       "pubDate": "2026-10-23",
       "summary": "Icelandic pension fund Almenni-Lifsverk, formed by a merger at the start of 2026, posted positive returns across its portfolios in the first nine months despite market volatility, with its deposit portfolio up 6.9% and domestic bonds 6.2%, while global equities returned 2.7% as the strong krona trimmed foreign-asset gains."
+    },
+    {
+    "title": "Iceland Gildi and Festa Pension Funds Approve Merger Creating Largest Fund by Members",
+    "url": "https://www.gildi.is/en/news/merger-of-gildi-and-festa-approved",
+    "source": "Gildi Pension Fund",
+    "pubDate": "2026-11-05",
+    "summary": "Gildi Pension Fund's extraordinary annual meeting on 5 November approved a merger with Festa Pension Fund, which had approved it a day earlier. Subject to Competition Authority and ministerial approval, the two will merge on 1 January 2027 under the Gildi name, with combined net assets of about ISK 1,570 billion at end-2025 and cost synergies estimated up to ISK 1.2 billion a year. Gildi's net assets rose ISK 38.3 billion in the first nine months to ISK 1,263.5 billion, with a 2.3 percent nominal return."
     }
   ],
   "IT": [
@@ -4220,8 +4272,14 @@ const NEWS = {
       "source": "EL PAÍS",
       "pubDate": "2026-10-22",
       "summary": "Mexico's social security institute (IMSS) tightened the voluntary Modalidad 40 pension scheme in October 2026: new entrants may contribute only on their last registered salary base plus one UMA (about MXN 117.31 a day in 2026), retroactive payments are abolished from 22 October 2026, and existing members keep their accrued rights and conditions."
+    },
+    {
+    "title": "Mexico Finance Secretary Urges AFOREs to Fund Infrastructure Under Plan Mexico",
+    "url": "https://amafore.org/noticias/comunicado-07-2026-el-ahorro-para-el-retiro-se-consolida-como-fuente-de-bienestar-y-crecimiento-para-mexico-amafore/",
+    "source": "Amafore",
+    "pubDate": "2026-11-10",
+    "summary": "At the Amafore 2026 meeting on 10 November, Mexico's Finance Secretary Edgar Amador said infrastructure and pension savings are natural partners and invited AFOREs to invest retirement savings in Plan Mexico and infrastructure projects on a voluntary basis, subject to financial, legal, operational and risk assessments. AFORE assets exceed 9 trillion pesos, about 57 percent of them from investment returns. CONSAR said retirement-system resources financing Mexican firms and strategic projects reach 2.3 trillion pesos, including over 1 trillion in national infrastructure."
     }
-
   ],
   "MY": [
     {
@@ -4458,8 +4516,14 @@ const NEWS = {
       "source": "TaxSavers",
       "pubDate": "2026-08-06",
       "summary": "Based on the latest CBS life-expectancy projection, the Netherlands confirmed the AOW state pension age remains 67 in 2026 and 2027 and will rise to 67 years and 3 months from 2028 to 2031. From the AOW age, the first income-tax bracket drops from 35.75% to 17.85%, and a full single AOW is EUR 1,662.16 a month from July 2026."
+    },
+    {
+    "title": "Two Million Dutch Retirees Could See Workplace Pensions Rise Up to 25 Percent in 2027",
+    "url": "https://www.iamexpat.nl/expat-info/dutch-news/2-million-dutch-retirees-could-see-pensions-rise-25",
+    "source": "IamExpat",
+    "pubDate": "2026-11-10",
+    "summary": "Some 37 Dutch pension funds plan to move to the new pension system on 1 January 2027, covering 7.7 million members including about 2 million retirees. Calculations by Aon commissioned by NOS suggest workplace pensions could rise between 12 and 25 percent, averaging 17 percent at the ten largest transitioning funds, with retail at 22.4 percent, agriculture at 21.7 percent and ABP at 13.9 percent. The increase depends on the funding ratio at 31 December 2026; ABP stood at 132.2 percent at end-September. The change affects occupational pensions, not the state AOW."
     }
-
   ],
   "NO": [
     {
@@ -5734,8 +5798,14 @@ const NEWS = {
       "source": "Central Provident Fund Board (Singapore)",
       "pubDate": "2026-02-12",
       "summary": "Singapore's FY2026 Budget grants a CPF top-up of up to SGD 1,500 in December 2026 to citizens aged 50 and above with lower retirement savings, raises senior-worker CPF contribution rates from January 2027, and will introduce a low-cost lifecycle investment scheme in 2028; the matched retirement savings scheme was expanded in 2026."
+    },
+    {
+    "title": "Singapore to Credit 1.04 Billion CPF Top-Ups for 782,000 Seniors by 8 December",
+    "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1120-b2026-cpf-top-up",
+    "source": "Singapore Ministry of Manpower",
+    "pubDate": "2026-11-20",
+    "summary": "Singapore's Ministry of Manpower and CPF Board announced on 20 November that over 782,000 eligible citizens born in 1976 or earlier will receive CPF top-ups of up to 1,500 Singapore dollars by 8 December, under a 1.04 billion dollar Budget 2026 measure. Those with retirement savings below 60,000 dollars and a home annual value up to 21,000 dollars get the full amount. Recipients aged 55 and above receive it in their Retirement Account, others in their Special Account, and no application is needed."
     }
-
   ],
   "SI": [
     {
@@ -6536,8 +6606,14 @@ const NEWS = {
       "source": "The Independent",
       "pubDate": "2026-10-15",
       "summary": "The SSA announced a 3.6% cost-of-living adjustment for 2027 (up from 2.8% in 2026), effective 31 Dec 2026 - the third-largest in nine years. Separately, the 2026 Trustees Report projects the OASI trust fund will be exhausted in 2032, implying a potential 22% benefit cut if unreformed."
+    },
+    {
+    "title": "2027 COLA of 3.6 Percent Varies by State as Social Security Faces 2032 Funding Gap",
+    "url": "https://www.independent.co.uk/us/money/social-security-cola-states-benefits-2027-b3085739.html",
+    "source": "The Independent",
+    "pubDate": "2026-11-16",
+    "summary": "The 3.6 percent Social Security cost-of-living adjustment for 2027 will lift average monthly retirement payments most in California, by about 375 dollars, followed by Delaware and Washington, while Montana and North Dakota see the smallest gains below 300 dollars, according to SSA state-level data. Experts caution the rise may not offset housing, healthcare and food costs, and note projections that a key funding source runs dry in 2032, potentially cutting payments by up to 22 percent without intervention."
     }
-
   ],
   "UY": [
     {
