@@ -1383,6 +1383,13 @@ const NEWS = {
       "source": "Cyprus Mail",
       "pubDate": "2026-09-23",
       "summary": "Labour Minister Marinos Mousiouttas said the planned pension reform will keep the system viable for 40-50 years, with more than 50,000 pensioners gaining over 100 euros a month and the early-retirement penalty cut from 12% to 7.5%. The first bill is due before parliament by 8 October, at a six-year cost of about 820 million euros."
+    },
+    {
+      "title": "Cyprus unveils dual-income pension overhaul with 15-year no-loss transition and incentives to work to 67",
+      "url": "http://cyprus-mail.net/2026/11/12/cyprus-outlines-major-pension-overhaul-with-minister-pushing-for-dual-income-model",
+      "source": "Cyprus Mail",
+      "pubDate": "2026-11-12",
+      "summary": "Labour Minister Marinos Mousiouttas said the reform will give every worker a state pension plus an occupational scheme, with gradual increases of 5-60% over three years and dual calculation for 15 years so no pensioner loses. Retiring at 63 keeps a 7.5% basic-pension cut during a five-year transition; working voluntarily to 67 adds about 15%, while later 63-year retirees face around 15% reductions. Provident funds stay voluntary for three years, then become mandatory if coverage misses 60%."
     }
 
   ],
@@ -1807,6 +1814,13 @@ const NEWS = {
       "source": "Cairo Governorate",
       "pubDate": "2026-06-25",
       "summary": "Egypt's National Organization for Social Insurance announced a 15% pension increase effective 1 July 2026 under a presidential decree, benefiting about 11.5 million pensioners at an estimated annual cost of EGP 70 billion, with a maximum increase of EGP 2,505 per beneficiary, paid via banks, post offices, ATMs and e-wallets."
+    },
+    {
+      "title": "Egypt to raise minimum pension to EGP 2,080 from January 2027",
+      "url": "https://www.arabfinance.com/en/news/newdetails/48882",
+      "source": "Arab Finance",
+      "pubDate": "2026-10-22",
+      "summary": "NOSI chairman Gamal Awad announced at Egypt Forum 2026 that the minimum monthly pension will rise from EGP 1,755 to EGP 2,080 in January 2027, benefiting about 380,000 retirees who completed at least 15 years of contributions at the minimum insured wage, out of roughly 11.5 million pensioners and beneficiaries."
     }
   ],
   "ES": [
@@ -1972,6 +1986,13 @@ const NEWS = {
       "source": "Tela (Finnish Pension Alliance)",
       "pubDate": "2026-05-15",
       "summary": "Authorised pension providers reported total earnings-related pension assets of 284 billion euros at the end of March 2026, down about 1 billion in the quarter as early-year market turbulence hit returns (nominal -0.1%, real -1.7%). Equities and equity-like instruments made up 60% of the portfolio, with 66% invested outside the euro area."
+    },
+    {
+      "title": "Finland confirms 1965 cohort retirement age 65 and 2027 life-expectancy coefficient",
+      "url": "https://www.etk.fi/en/topical-issues/retirement-age-confirmed-for-those-born-in-1965-linked-to-life-expectancy-for-the-first-time",
+      "source": "Finnish Centre for Pensions",
+      "pubDate": "2026-11-09",
+      "summary": "The Ministry of Social Affairs and Health confirmed a lowest old-age pension age of 65 for people born in 1965, the first cohort whose retirement age is linked to life expectancy; partial early retirement is possible at 62. The 2027 life-expectancy coefficient of 0.94453 cuts starting earnings-related pensions by about 5.5%, with a target retirement age of 66 years and 3 months offsetting the reduction."
     }
 
   ],
@@ -2224,6 +2245,13 @@ const NEWS = {
       "source": "BusinessGhana",
       "pubDate": "2026-07-15",
       "summary": "The Social Security and National Insurance Trust said it had 2,179,295 active members as of July 2026 and aims to reach 2.8 million by 2028, adding about 300,000 a year. Total contributions exceeded 12 billion cedis by end-2025 and stood at about 6.7 billion cedis in the first half of 2026, as it pushes to cover informal and gig workers."
+    },
+    {
+      "title": "Ghana's 2027 budget earmarks GH¢4.15bn for public-sector pensions",
+      "url": "https://thevaultznews.com/2026/11/14/2027-budget-commits-gh%c2%a24-15bn-to-public-sector-pensions",
+      "source": "The Vaultz News",
+      "pubDate": "2026-11-14",
+      "summary": "Finance Minister Cassiel Ato Forson's 12 November budget allocates about GH¢25.37bn for retirement benefits and past obligations: GH¢4.15bn for pensions, GH¢1.3bn for gratuities, GH¢6.02bn for social security and GH¢13.9bn for arrears. Commentators note the SSNIT minimum pension of GH¢400 still lags behind the 2027 daily minimum wage of GH¢25.04."
     }
 
   ],
@@ -3555,7 +3583,14 @@ const NEWS = {
     "source": "Government of Kazakhstan (gov.kz)",
     "pubDate": "2026-09-09",
     "summary": "From 7 September 2026, amendments to the Social Code let UAPF contributors transfer up to 100% of their savings — including compulsory, occupational and voluntary contributions — to licensed private investment portfolio managers, choosing among conservative, moderate and high-risk portfolios via the invest.enpf.kz portal."
-  }
+  },
+    {
+      "title": "Kazakhstan activates age-based pension portfolio rules with minimum-return guarantees",
+      "url": "https://en.tengrinews.kz/kazakhstan_news/how-kazakhstanis-pension-money-will-be-managed-new-rules-275039",
+      "source": "Tengrinews",
+      "pubDate": "2026-11-16",
+      "summary": "Rules approved by the financial-market regulator took effect on 16 November, letting UAPF savers choose a private manager and one of three portfolios by years left to retirement. Managers must hit portfolio minimum returns of 90%, 85% or 80% of benchmark and cover shortfalls from their own capital; returns cannot offset losses across portfolios. Savings switch automatically to safer funds as retirement nears, and revert to the National Bank if no suitable option exists."
+    }
   ],
   "LK": [
         {
@@ -3634,6 +3669,13 @@ const NEWS = {
         "source": "The Independent (Sri Lanka)",
         "pubDate": "2026-08-08",
         "summary": "Cabinet greenlit amending the Employees' Provident Fund Act No. 15 of 1958 so members receive a guaranteed minimum 9% annual interest for 2023-2026, cushioning the step-down coupon (12% to 2025, 9% thereafter) imposed by Domestic Debt Optimisation on superannuation fund bonds."
+    },
+    {
+      "title": "Sri Lanka discusses EPF-funded pensions, health insurance and housing for private workers",
+      "url": "https://economynext.com/sri-lanka-discussing-private-sector-pension-housing-benefits-from-epf-minister-289266",
+      "source": "EconomyNext",
+      "pubDate": "2026-11-07",
+      "summary": "Trade Minister Wasantha Samarasinghe said the government is exploring a contributory pension model for private-sector employees plus medical insurance and housing projects financed through the EPF, now over Rs 6,000bn with 20% combined EPF/ETF contributions. Withdrawals remain at 50 for women and 55 for men; officials say low-payout sectors such as the 20,000-strong cooperative service need attention."
     }
 
 
@@ -4437,7 +4479,14 @@ const NEWS = {
     "source": "Business Post Nigeria",
     "pubDate": "2026-09-18",
     "summary": "PenCom will launch the long-delayed Minimum Pension Guarantee on 10 November 2026, setting a payment floor for low-income retirees; President Tinubu also unveiled the PenCare healthcare programme and a ₦758 billion bond for accrued pension rights."
-  }
+  },
+    {
+      "title": "Nigeria sets N52,500 minimum pension floor for 173,209 retirees; states must pay in",
+      "url": "https://allafrica.com/stories/202611120177.html",
+      "source": "AllAfrica / Daily Trust",
+      "pubDate": "2026-11-12",
+      "summary": "PenCom said President Tinubu activated the statutory minimum pension guarantee, lifting eligible Contributory Pension Scheme retirees below N52,500 to that floor. Of 173,209 beneficiaries, 54% are private-sector retirees, 34% federal and 12% state. The N400bn Pension Protection Fund (N350bn federal, N50bn industry) must be joined by state contributions before state retirees qualify."
+    }
   ],
   "NL": [
     {
@@ -4926,6 +4975,13 @@ const NEWS = {
       "source": "ADERS-Peru",
       "pubDate": "2026-10-15",
       "summary": "Peru's banking and pension regulator (SBS) will issue a new framework by November 2026 to let pension fund managers (AFPs) offer more flexible products and plans to admit new competitors from 2027. More than 1.8 million AFP members may choose between salary-based and balance-based commissions from 14 December 2026 to 14 May 2027, with a seven-year hybrid transition."
+    },
+    {
+      "title": "Peru authorises one-off S/200 bonus for ONP pensioners hit by El Nino prices",
+      "url": "https://www.elnacional.pe/2026/11/onp-bono-200-pensionistas-fenomeno-el-nino.html",
+      "source": "El Nacional",
+      "pubDate": "2026-11-18",
+      "summary": "Emergency Decree 018-2026, published in El Peruano, authorises ONP to pay a one-off S/200 in December 2026 to National Pension System retirees with definitive pensions on the 30 November payroll, offsetting food-price rises linked to El Nino. The bonus is not pensionable, limited to one per person and incompatible with public-sector pay; state pensions are typically S/300-S/600."
     }
   ],
   "PH": [
@@ -5005,6 +5061,13 @@ const NEWS = {
       "source": "Department of Finance (Philippines)",
       "pubDate": "2026-02-26",
       "summary": "The Social Security System (SSS) will raise retirement and disability pensions by 10% and survivor pensions by 5% in 2026 under its three-year Pension Reform Program, with no member contribution increase. SSS reserves reached PHP 1.065 trillion in 2025 with a record PHP 142.97 billion net income, and it launched a micro-loan programme for pensioners."
+    },
+    {
+      "title": "Philippines SSS nine-month net income falls 33% as pension payouts climb",
+      "url": "https://mb.com.ph/2026/11/13/sss-end-september-net-income-falls-33-on-higher-benefit-payouts",
+      "source": "Manila Bulletin",
+      "pubDate": "2026-11-13",
+      "summary": "SSS net income for January-September 2026 dropped to P62.7bn from P93.9bn, while benefit payments rose 19% to P266.3bn and total expenses 26% to P315.9bn, reflecting the early second-tranche 10% retirement/disability and 5% survivor pension increases from June. Total assets nonetheless reached a record P1.39 trillion at end-September."
     }
 
   ],
@@ -5164,7 +5227,14 @@ const NEWS = {
     "source": "Poland Radar",
     "pubDate": "2026-09-10",
     "summary": "After March 2026 pensions rose 5.3% and the minimum pension reached 1,978.49 zł, a proposed September top-up now looks unlikely: H1 inflation of 2.7% is well below the 5% trigger and the enabling bill has stalled in parliament."
-  }
+  },
+    {
+      "title": "Poland's 2027 pension indexation forecast at 3.96%, widow's pension share to rise",
+      "url": "https://digitalnexus.pl/en/polska/waloryzacja-emerytur-w-marcu-2027-prognoza-nadal-396-proc",
+      "source": "Digital Nexus",
+      "pubDate": "2026-11-13",
+      "summary": "The draft 2027 budget assumes 3.96% pension and disability indexation from 1 March, lifting the minimum benefit from PLN 1,978.49 to PLN 2,056.84 gross; about PLN 19bn is earmarked for indexation and PLN 32.1bn for 13th/14th pensions. From January 2027 the second widow-pension component rises from 15% to 25% of the second benefit; the final rate depends on GUS data due in early 2027."
+    }
   ],
   "PT": [
     {
@@ -5638,6 +5708,13 @@ const NEWS = {
         "source": "Eye of Riyadh",
         "pubDate": "2026-11-05",
         "summary": "The General Organization for Social Insurance said total insurance-benefit expenditure reached SAR 10.7 billion in November 2026, with SANED unemployment compensation above SAR 87.2 million and occupational-hazard pensions surpassing SAR 10 million; online transactions exceeded 1.8 million."
+    },
+    {
+      "title": "Saudi GOSI waives social insurance debts of companies that exited the market",
+      "url": "https://sa.mofcom.gov.cn/zcfg/art/2026/art_1d24cac6c45c45e299a163e3a95ba625.html",
+      "source": "MOFCOM Saudi Arabia",
+      "pubDate": "2026-11-04",
+      "summary": "GOSI will grant a 100% social-insurance debt waiver to companies that have ceased operations and left Saudi Arabia, subject to approval, settling legacy liabilities while protecting contributors rights. It also upgraded business registration and termination services and expanded GOSI Business e-payments, letting employers pay amounts above SAR 30,000 in instalments."
     }
 
   ],
@@ -6771,6 +6848,13 @@ const NEWS = {
       "source": "Vietnam.vn",
       "pubDate": "2026-11-09",
       "summary": "During the National Assembly's 2nd Session discussion on 9 November 2026 of the draft Law amending the Social Insurance Law, deputies proposed lowering the age for social pension benefits from 75 to 70 (and from 70 to 65 for poor/near-poor households), to cover vulnerable elderly who currently fall through the social-security gap. The Ministry of Interior counts nearly 16.5 million elderly, of whom over 3.53 million receive monthly social insurance benefits; lowering the age is estimated to cost the state budget about VND 11,680bn per year."
+    },
+    {
+      "title": "Vietnam passes social insurance law amendments; social pension age cut left for later decision",
+      "url": "https://www.vietnam.vn/en/se-xem-xet-giam-dan-do-tuoi-huong-tro-cap-huu-tri-xa-hoi",
+      "source": "Vietnam.vn",
+      "pubDate": "2026-11-21",
+      "summary": "At the 21 November press conference after the National Assembly's second session, legislators said the amended Social Insurance Law was passed, keeping the social pension age at 75 (70 for poor and near-poor households) for now. The government will later propose gradual reductions to the Standing Committee when budget conditions allow; the Interior Minister also deferred platform-worker mandatory coverage and individual supplementary pension changes to a 2027-2028 comprehensive review."
     }
   ],
   "ZA": [
