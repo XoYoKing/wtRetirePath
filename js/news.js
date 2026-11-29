@@ -2504,6 +2504,13 @@ const NEWS = {
       "source": "Croatia Week",
       "pubDate": "2026-05-29",
       "summary": "In his State of the Nation address, Prime Minister Andrej Plenkovic said the annual pension supplement will rise to 7 euros per year of pensionable service this December (from 6), averaging about 208 euros per pensioner with 258 million euros allocated, and that from 1 January 2027 pensions will be exempt from personal income tax. The government targets an average pension of 800 euros by 2028."
+    },
+    {
+      "title": "Croatian parliament debates full pension tax exemption for 2027",
+      "url": "https://www.portal.hr/en/novosti/hr/115927-sabor-petak-raspravlja-potpunom-oslobadanju-mirovina-poreza",
+      "source": "Portal.hr / Hina",
+      "pubDate": "2026-11-21",
+      "summary": "MPs debated the final draft of amendments to the income, profit and VAT laws that would raise the special tax relief for pensioners from 50% to 100% from 1 January 2027, effectively abolishing pension income tax for about 541,000 retirees with pensions above EUR 600 a month. The Treasury estimates the exemption will cost about EUR 180m in revenue. Pensioners groups warn roughly 700,000 retirees below the threshold gain nothing and could face higher local utility bills."
     }
   ],
   "HU": [
@@ -2583,6 +2590,13 @@ const NEWS = {
       "source": "Xin Daobao (New Herald)",
       "pubDate": "2026-11-03",
       "summary": "The government unveiled its 2027 pension adjustment: a uniform 3% increase for all pensions from January, plus tiered top-ups lifting low pensions toward 120,000 forint, and the first payment of the 14th-month pension (initially one week's amount). About 455,000 low-income pensioners are expected to benefit alongside the existing 13th-month pension."
+    },
+    {
+      "title": "Hungary adopts pensioner support card from 2027, phased in over four years",
+      "url": "https://directemigreren.nl/en/hongarije/nieuws/hongarije-gepensioneerden-krijgen-vanaf-2027-een-jaarlijkse-steun-47ca836f7188",
+      "source": "DirectEmigreren / Magyar Kozlony",
+      "pubDate": "2026-11-18",
+      "summary": "Government decision 1376/2026 of 18 November gives Hungarian-resident pensioners a dedicated annual support card from 2027 for those with combined monthly benefits below HUF 500,000. Only 25% of the support is paid up to 31 October 2027, rising to 50% in 2028 and 75% in 2029, with the full HUF 200,000 annual amount (HUF 100,000 for higher pensions) reached in 2030. Finance ministry rules on eligible goods and services are due by 31 January 2027."
     }
   ],
   "ID": [
@@ -3092,6 +3106,13 @@ const NEWS = {
       "source": "CCPIT (Italy)",
       "pubDate": "2026-11-10",
       "summary": "INPS confirmed that from 1 January 2026 Italian pensions will be revalued by 1.4%-1.5% under an inflation-linked band mechanism: full adjustment for pensions up to four times the minimum (2,413.6 euros), 90% for 4-5 times and 75% above five times, with about 1.8 million retirees set to benefit."
+    },
+    {
+      "title": "Italy pays November pensions on 2 November; digital SEND notices for pensioners from 2027",
+      "url": "https://en.lamilano.it/dai-media/pensioni-pagamento-dal-2-novembre-conguagli-730-sul-cedolino-e-dal-2027-notifiche-digitali-con-send/",
+      "source": "La Milano / Adnkronos",
+      "pubDate": "2026-10-30",
+      "summary": "INPS credited November 2026 pensions on Monday 2 November, the first banking day after All Saints Day, and applied 730/2026 tax adjustments plus the last instalments of regional and municipal surcharges on the payslip; post-office cash collection was capped at EUR 1,000 net. INPS also announced a phased move from 2027 to SEND, the national digital notification platform, with notices readable via the IO app or SEND using SPID/CIE and email, PEC or SMS alerts for those without digital identity."
     }
   ],
   "JP": [
@@ -3257,6 +3278,13 @@ const NEWS = {
       "source": "The Eastleigh Voice",
       "pubDate": "2026-02-10",
       "summary": "The Central Organisation of Trade Unions (COTU) rebuked the Federation of Kenyan Employers for opposing the fourth-phase NSSF rates that took effect on 1 February 2026, which raised the Tier II ceiling to 108,000 shillings (5,940 each side) and the maximum monthly contribution to 12,960 shillings. COTU called the reforms vital for a dignified retirement."
+    },
+    {
+      "title": "Kenya NSSF contributions sixfold higher at Sh8.5bn a month; Sh1 trillion assets target",
+      "url": "https://www.thecitizen.co.tz/kenya/business/nssf-contributions-rise-to-sh8-5bn-as-ruto-targets-sh1-trillion-fund-5675572",
+      "source": "The Citizen / Nation Media Group",
+      "pubDate": "2026-11-18",
+      "summary": "In his State of the Nation address President Ruto said monthly NSSF contributions have risen sixfold from Sh1.4bn in 2023 to over Sh8.5bn, while assets grew from Sh288bn in 2022 to Sh850bn in November 2026, targeting Sh1 trillion by June 2027. Members earned 17% interest for 2024/25 (up from 11%), and claim processing was cut from 82 days to seven, with a longer-term goal of 24-hour settlement."
     }
 
 
@@ -3504,6 +3532,13 @@ const NEWS = {
       "source": "Jarayid",
       "pubDate": "2026-03-20",
       "summary": "Kuwait scored 72.9 out of 100 in the 2026 Pension Systems Index (CFA Institute / Mercer), ranking second among Gulf states, with a Benefits Adequacy score of 88.3 (grade A) that outperformed France, Germany and Switzerland, reflecting high pension income adequacy despite an ageing population."
+    },
+    {
+      "title": "Kuwait pension fund wins London High Court case; Man Group ordered to pay $107m",
+      "url": "https://www.ticker.app/lse/EMG/rns/2026-11-20/Update-on-High-Court-Proceedings-brought-by-PIFSS/1399E",
+      "source": "Man Group RNS / London Stock Exchange",
+      "pubDate": "2026-11-20",
+      "summary": "Following a 5 November judgment, the High Court ordered two Man Group subsidiaries to pay about $107m this month to Kuwaits Public Institution for Social Security (PIFSS), reflecting the $155m the court said PIFSS could recover after deductions for co-defendant settlements. The case concerns alleged bribery of former PIFSS director Fahad Al Rajaan, who ran the fund from 1984 to 2014; interest and costs may not be decided until early 2027 and Man Group is considering an appeal."
     }
   ],
   "KZ": [
@@ -3757,7 +3792,14 @@ const NEWS = {
     "source": "LRT (Lithuanian National Radio)",
     "pubDate": "2026-09-12",
     "summary": "More than 500,000 people have withdrawn over €3 billion (about 3% of GDP) since the two-year opt-out window opened in January 2026; the Bank of Lithuania governor said the spending cushions the hit from rising energy prices."
-  }
+  },
+    {
+      "title": "Sodra expects up to 70% of Lithuanians to leave second-pillar pension funds",
+      "url": "http://www.lrt.lt/en/news-in-english/19/3103202/up-to-70-of-lithuanians-expected-to-withdraw-from-private-pension-funds-sodra-estimates",
+      "source": "LRT English",
+      "pubDate": "2026-11-25",
+      "summary": "Sodras pension annuity division told parliaments Budget and Finance Committee that next years forecasts already assume at least a 70% total withdrawal rate from the second pillar. About 52% of participants, or 749,000 people, left in the first nine months while roughly 730,000 kept saving; 41,000 earlier withdrawers returned. Assets of the state annuity fund cover 135% of liabilities, but the committee questioned its cost base as contributions shrink."
+    }
   ],
   "LU": [
     {
@@ -3915,7 +3957,14 @@ const NEWS = {
     "source": "INDEXO / FinancialReports.eu",
     "pubDate": "2026-08-30",
     "summary": "Pension manager INDEXO said second-pillar assets under management grew 18.4% year-on-year to €1,543 million by end-Q2 2026, driven by contributions and investment returns despite a 2.5% drop in client numbers amid the opt-out wave."
-  }
+  },
+    {
+      "title": "Latvian president proposes restoring 6% second-pillar contribution rate after 2029",
+      "url": "https://news.inbox.eu/1511llq-what-will-happen-to-the-pension-savings-of-latvians-after-2029-rinkevics-made-a-proposal",
+      "source": "Inbox.eu / LETA",
+      "pubDate": "2026-11-27",
+      "summary": "President Edgars Rinkevics proposed at a 27 November meeting with Finance Minister Arvils Aseradens that Latvia consider restoring the 6% second-pillar contribution rate once the temporary 2025-2028 arrangement expires. Since 1 January 2025 one percentage point has been redirected to the first pillar, cutting the funded scheme to 5%. The idea is a proposal for government consideration, not a decision, and was discussed alongside 2027 budget deficit reduction plans."
+    }
   ],
   "MA": [
     {
@@ -4731,7 +4780,14 @@ const NEWS = {
     "source": "Ansu Invest",
     "pubDate": "2026-04-20",
     "summary": "A bill registered at the Parliament Secretariat to amend the EPF Act 2019 would give Nepal's largest retirement fund its broadest mandate yet — capital-market instruments, ICT projects and SEBON-approved mutual, private equity and venture capital funds."
-  }
+  },
+    {
+      "title": "Nepal provident funds pay 3.2-4.5% as new investment powers await rules",
+      "url": "https://www.sharesansar.com/index.php/newsdetail/contributors-earn-32-percent-their-savings-could-do-more-2026-11-17?skip=true",
+      "source": "ShareSansar",
+      "pubDate": "2026-11-17",
+      "summary": "For FY 2083/84 Nepals EPF pays 3.75% on provident and contributory pension balances and the Social Security Fund credits 3.2% on old-age security accounts, while CIT pays 3.75% on its approved retirement fund and 4.50% on the citizen pension scheme. Rates have fallen from 8% five years ago. A 2026 ordinance lets EPF, CIT and SSF invest in mutual funds, private equity and venture capital, but benchmark indices, concentration limits and manager rules are still missing."
+    }
   ],
   "NZ": [
     {
@@ -4896,7 +4952,14 @@ const NEWS = {
     "source": "TSCO Group / ONA",
     "pubDate": "2026-10-26",
     "summary": "Oman's pension system rose nine points to 69.9/100 in the 2026 Global Marsh Pension Index, advancing from Category C+ to B (21st of 55); adequacy reached Category A at 80.3 points."
-  }
+  },
+    {
+      "title": "Oman details expatriate provident scheme: 9% employer contributions from July 2027",
+      "url": "https://www.muscatdaily.com/2026/11/02/provident-scheme-for-expats-set-for-july-2027-launch/",
+      "source": "Muscat Daily",
+      "pubDate": "2026-11-02",
+      "summary": "The Social Protection Fund said the Provident Scheme for non-Omani workers starts 19 July 2027, with employers contributing 9% of basic monthly wages and returns paid under the Social Protection Law. Gratuity accrued before that date can be retained by the employer until exit and recalculated at the departure wage, paid into the workers bank account at launch, or transferred to the workers SPF account. The scheme replaces end-of-service gratuity for covered service."
+    }
   ],
   "PE": [
     {
@@ -5148,7 +5211,14 @@ const NEWS = {
     "source": "The Destination",
     "pubDate": "2026-05-01",
     "summary": "On Labour Day the government said the minimum EOBI pension for private-sector retirees rose from ₨10,000 to ₨11,500 (a 15% formula increase) and confirmed plans to extend EOBI and social security to agriculture, domestic and informal-sector workers."
-  }
+  },
+    {
+      "title": "Pakistan 2026-27 pension hike calculated on baseline, not gross pension",
+      "url": "https://pakjobsolution.com/pension-increase-2026",
+      "source": "Pak Job Solution",
+      "pubDate": "2026-11-19",
+      "summary": "The Finance Division notified a 7% increase from 1 July 2026 on the fixed baseline pension of federal civil, armed forces and civil armed forces pensioners, not on the current gross amount, also covering new retirees and family pensions. Sindh and Khyber Pakhtunkhwa apply 7%, while Punjab gives existing retirees 3.5% of net pension. EOBI said on 29 August that any further increase depends on fund finances and an actuarial assessment, so no 2026 hike was approved."
+    }
   ],
   "PL": [
     {
@@ -5550,7 +5620,14 @@ const NEWS = {
     "source": "Srpske Novine",
     "pubDate": "2026-10-15",
     "summary": "Pensions will rise 7.5% from 1 December 2026 under the PIO Fund's statutory three-formula mechanism (the path depends on pensions' share of GDP); President Vucic separately pledged a rise above 10% in 2027 if GDP growth exceeds 4.2%."
-  }
+  },
+    {
+      "title": "Serbia pension raise of 7.5% officially published; first higher payments in January",
+      "url": "https://serbia.layer3.press/articles/7a4ab441-79ed-4df8-812a-4146ed15ecfe",
+      "source": "Layer3 Serbian Hub",
+      "pubDate": "2026-11-24",
+      "summary": "The PIO Funds decision raising pensions by 7.5% from December 2026 was published in the Official Gazette. The adjustment applies to amounts set at the December 2025 indexation, adds about 750 dinars per 10,000 dinars of pension, and also lifts the minimum pension, the general point value and several cash benefits. Most retirees receive the higher amount in January 2027; no application is needed as the fund recalculates ex officio."
+    }
   ],
   "RU": [
     {
@@ -6934,6 +7011,13 @@ const NEWS = {
       "source": "Chartered Employee Benefits",
       "pubDate": "2026-07-01",
       "summary": "From 1 March 2026 the annual deductible retirement contribution ceiling rose from 350,000 to 430,000 rand, the retirement interest de minimis from 247,500 to 360,000 rand, the living-annuity commutation threshold from 125,000 to 150,000 rand, and the tax-free investment annual limit from 36,000 to 46,000 rand; Old Mutual reported a 33% improvement in preservation since the Two-Pot system's inception."
+    },
+    {
+      "title": "South Africa pension adjudicator seeks 35% levy hike as complaints surge",
+      "url": "https://thenational.co.za/news/2026-11-21-pension-funds-adjudicator-seeks-35-levy-increase-as-complaints-surge",
+      "source": "The National",
+      "pubDate": "2026-11-21",
+      "summary": "The Pension Funds Adjudicator proposed raising the annual levy from R12.46 to R16.84 per member for 2027/28, with a R189m budget against R121m this year. Complaints reached 13,041 in 2025/26, up 26%, with 3,864 added since the two-pot system began. FSCA data show 16,556 employers had defaulted on contributions by 28 February 2026, leaving about R8.3bn unpaid and affecting roughly 590,000 members."
     }
   ]
 };
