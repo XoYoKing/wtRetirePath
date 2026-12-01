@@ -4700,8 +4700,14 @@ const NEWS = {
         "source": "Direct Emigreren",
         "pubDate": "2026-10-08",
         "summary": "Finance Minister Jens Stoltenberg presented the 2027 state budget on 7 October 2026 proposing the largest income-tax cut in two decades; the minimum pension for single people stays untaxed, the social-security contribution (trygdeavgift) on pensions remains at 5.1%, and the personal allowance rises to NOK 120,180. The Storting decides in December."
+    },
+    {
+      "title": "Norway consults on linking state pension age to life expectancy from 2029",
+      "url": "https://english.news.cn/europe/20261117/bc2387d5dedd49a1849430599410ff14/c.html",
+      "source": "Xinhua",
+      "pubDate": "2026-11-17",
+      "summary": "The government opened a consultation on replacing the fixed state pension age of 67 with a life-expectancy-linked benchmark from 2029; the earliest claiming age of 62 would rise in parallel. People born in 1967 would be first affected, by about three months, while those born in the late 1990s could face a standard age near 70 and an earliest age near 65. Consultation closes 17 February 2027, with a bill planned for spring 2027."
     }
-
   ],
   "NP": [
     {
@@ -5383,6 +5389,13 @@ const NEWS = {
       "source": "The Portugal Post",
       "pubDate": "2026-08-20",
       "summary": "Portugal's sustainability factor—which cuts pensions for early claimants based on longevity—rose to 17.63% in 2026 (from 16.93% in 2025, coefficient 0.8237). Following the 18 August 2026 presentation of the Bravo working group report, the government reiterated it will not undertake structural pension reform this parliamentary term, prioritising targeted measures such as the Single Social Benefit and the Simplified Contribution Cycle. The EC warns pension spending could reach 15.1% of GDP by 2045."
+    },
+    {
+      "title": "Portugal extends Regressar tax breaks to returning pensioners in 2027 budget",
+      "url": "https://www.theportugalnews.com/news/2026-11-24/emigrant-pensioners-who-return-to-portugal-will-benefit-from-tax-incentives/1121296",
+      "source": "The Portugal News",
+      "pubDate": "2026-11-24",
+      "summary": "A 23 November committee amendment to the 2027 State Budget extends the Regressar scheme to pensioners. Qualifying returnees get full personal income tax exemption on foreign pension income taxable in Portugal for five years up to the 7th bracket, plus a 50% exemption on part of the 8th bracket. Eligibility requires five years of non-residence and Portuguese tax residency from 2027 to 2032."
     }
   ],
   "QA": [
@@ -5462,6 +5475,13 @@ const NEWS = {
       "source": "Qatar News Agency",
       "pubDate": "2026-06-22",
       "summary": "The General Retirement and Social Insurance Authority (Daman) launched a Financial Wellbeing Program for Retirees in cooperation with the Qatar Finance and Business Academy, with three workshops on budgeting, lifestyle finance and long-term planning. The initiative, aligned with Qatar National Vision 2030, aims to equip retirees with practical tools to manage post-retirement life. Daman also continues to expand its 'Al Safwa' retiree discounts programme under the new identity."
+    },
+    {
+      "title": "Qatar's Daman joins GCC push for cross-border social insurance and retiree benefits",
+      "url": "https://qna.org.qa/en/News-Area/News/2026-11/25/daman-participates-in-25th-gcc-civil-retirement-social-insurance-authorities-heads-meeting",
+      "source": "Qatar News Agency",
+      "pubDate": "2026-11-25",
+      "summary": "Daman attended the 25th GCC meeting of civil retirement and social insurance authorities in Manama on 25 November. The meeting reviewed the 2026-2030 plan, the unified system protecting GCC citizens working in another member state, electronic connectivity between national authorities, and the planned Taqdeer Khaleeji initiative offering benefits and discounts to retirees across the Gulf."
     }
   ],
   "RO": [
@@ -5541,7 +5561,14 @@ const NEWS = {
     "source": "The Star (Reuters)",
     "pubDate": "2026-02-18",
     "summary": "Romania's Constitutional Court upheld a government plan to raise judges' and prosecutors' retirement age toward 65 over 15 years and cap their pensions at 70% of final gross salary, part of a broader special-pensions overhaul tied to EU recovery funds."
-  }
+  },
+    {
+      "title": "Romania's private pension managers urge a 6% Pillar II target and higher Pillar III tax relief",
+      "url": "https://actmedia.ro/financial-and-banking/apapr-pillar-ii-pension-contribution-must-increase-from-4.75-to-6-by-2031/122804",
+      "source": "ACT Media",
+      "pubDate": "2026-11-19",
+      "summary": "APAPR told the ISF conference that Pillar II now manages about 237 billion lei for 8.5 million participants with an 8.5% average annual return. It proposes gradually raising the contribution from 4.75% to 6% by 2031, in line with Romania's 2025-2031 budget-structure plan, and lifting the long-unchanged 400-euro annual Pillar III tax deduction ceiling to 1,200 euros or a multiple of the minimum wage."
+    }
   ],
   "RS": [
     {
@@ -5706,6 +5733,13 @@ const NEWS = {
       "source": "Izvestia",
       "pubDate": "2026-01-01",
       "summary": "Russia indexed insurance pensions by 7.6% from 1 January 2026 (fixed payment rising to 9,584.69 rubles and the individual pension coefficient to 156.76 rubles, lifting the average old-age pension to about 27,000 rubles), social pensions by 6.8% from 1 April, and military pensions by 4% from 1 October."
+    },
+    {
+      "title": "Russia's State Duma advances bill to move pension savings into long-term savings accounts",
+      "url": "https://potok.media/en/news/2026/11/26/russia-advances-bill-to-transfer-pension-savings",
+      "source": "Potok Media (Interfax)",
+      "pubDate": "2026-11-26",
+      "summary": "Bill No. 28928-9 passed its first reading on 26 November. From 1 April 2027 funded pension contributions would stop and about 6.6 trillion rubles of existing savings (3.6 trillion in non-state pension funds and 2.98 trillion held by VEB for inactive savers) would move into the Long-Term Savings Program. Women could draw from 55 and men from 60, or after 15 years; transferred savings, state co-financing and investment earnings would be guaranteed."
     }
   ],
   "SA": [
@@ -6038,7 +6072,14 @@ const NEWS = {
     "source": "OECD",
     "pubDate": "2026-06-01",
     "summary": "The OECD Economic Survey Slovenia 2026 notes the 2025 pension reform — shifting indexation toward prices and extending the reference wage period — cuts long-term pension expenditure by about 1 percentage point of GDP by 2070 while raising accrual rates."
-  }
+  },
+    {
+      "title": "Slovenia's draft Development Act would let pensioners work and keep a full pension",
+      "url": "https://www.gov.si/en/news/2026-11-04-minister-anze-logar-discusses-slovenias-development-act-and-economic-future-on-the-govsi-podcast",
+      "source": "Government of Slovenia",
+      "pubDate": "2026-11-04",
+      "summary": "A government briefing on the draft Act on Emergency Measures for Slovenia's Development said the package includes provisions allowing people to continue working while receiving their full old-age pension. The same omnibus bill proposes a cap on social security contributions for high earners and changes to rental-income taxation."
+    }
   ],
   "SK": [
     {
@@ -6117,7 +6158,14 @@ const NEWS = {
     "source": "TASR (Slovak News Agency)",
     "pubDate": "2026-08-27",
     "summary": "Prime Minister Robert Fico said the contribution to the second (capitalisation) pension pillar would remain unchanged in the 2026 consolidation, and that a working group would explore locking in a statutory minimum contribution rate."
-  }
+  },
+    {
+      "title": "Slovakia to guarantee a 708.60-euro minimum pension for people aged 85 and over",
+      "url": "https://www.topky.sk/cl/10/9552711/Dobra-sprava-pre-cast-penzistov--Od-buduceho-roka-dostanu-VYSSI-dochodok--Musia-splnit-TIETO-podmienky",
+      "source": "Topky",
+      "pubDate": "2026-11-12",
+      "summary": "Under an amended social insurance law, people aged 85 or over with at least 30 years of pension insurance will have their monthly pension guaranteed at 240% of the single-person subsistence minimum, or 708.60 euros in 2027. The Social Insurance Agency will apply the increase automatically, first paying it in April 2027 with retroactive payment from January."
+    }
   ],
   "TH": [
     {
@@ -6283,6 +6331,13 @@ const NEWS = {
       "source": "Tunisia News",
       "pubDate": "2026-08-18",
       "summary": "On 18 August 2026, Prime Minister Sarra Zaafrani Zenzri chaired a ministerial meeting launching the drafting of the first legal texts for a structural reform of Tunisia's social security and healthcare systems. The plan covers adapting pension schemes to demographic change, expanding coverage to informal, agricultural, fisheries, self-employed and platform workers, and strengthening governance of the social funds, with urgent measures first and phased longer-term reforms."
+    },
+    {
+      "title": "Tunisia's CRES proposes a dedicated fund to finance early retirements",
+      "url": "https://www.nessma.tv/en/tunisia/actu/studies-highlight-social-protection-gaps-in-tunisia/599938",
+      "source": "Nessma TV",
+      "pubDate": "2026-11-12",
+      "summary": "At a 12 November workshop, Tunisia's CRES presented three studies showing public-sector early retirements reached 13,297 in 2023, or 50.4% of new CNRPS retirees, while the contributor-to-pensioner ratio fell from 2.87 in 2010 to 1.88 in 2023. It proposed a dedicated reserve fund for hardship, disability and work-related early exits, with personal-convenience retirements subject to actuarial deductions."
     }
   ],
   "TR": [
@@ -6362,6 +6417,13 @@ const NEWS = {
       "source": "Haberler",
       "pubDate": "2026-10-19",
       "summary": "A bill submitted to the Turkish Parliament on 16 October 2026 by YENİ Party deputy İbrahim Arslan would remove the fixed lower limit of TRY 23,552 on the lowest retirement pension and index it to the net minimum wage (currently TRY 28,075), a jump of about 19%. Referred to the Planning and Budget Committee on 19 October, the proposal would automatically update the floor with future minimum-wage changes. Separately, the labour minister said on 3 November an additional pension improvement is being prepared for January 2027."
+    },
+    {
+      "title": "Turkey's cabinet reviews an additional pension increase for 17 million retirees",
+      "url": "https://www.hurriyetdailynews.com/amp/cabinet-to-discuss-pension-increases-fund-probe-229728",
+      "source": "Hürriyet Daily News",
+      "pubDate": "2026-11-23",
+      "summary": "President Erdoğan chaired a 23 November cabinet meeting on an additional increase covering more than 17 million pensioners and plans to raise the minimum monthly pension. A bill is expected to be submitted to parliament after budget deliberations conclude; Erdoğan said on 18 November that the measure would be in place before the new year."
     }
   ],
   "TW": [
@@ -6441,6 +6503,13 @@ const NEWS = {
       "source": "Asia Daily",
       "pubDate": "2026-09-30",
       "summary": "Amendments to the Enforcement Rules of Taiwan's Labor Pension Act took effect on 17 July 2026, letting workers covered solely by the old system voluntarily contribute up to 6% of wages (without changing their status) and, with employer agreement, settle old-system entitlements early into a personal pension account. By 31 August more than 37,000 old-system workers had begun voluntary contributions; by 30 September 666 workers at 200 firms had settled about NT$2.1bn."
+    },
+    {
+      "title": "Taiwan raises labor-pension contribution brackets in line with the 2027 minimum wage",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169634",
+      "source": "Executive Yuan Gazette",
+      "pubDate": "2026-11-20",
+      "summary": "The Ministry of Labor amended the Monthly Contribution Classification Table for Labor Pensions, effective 1 January 2027. The 26th bracket rises from NT$30,300 to NT$30,900, matching the new monthly minimum wage. About 1.35 million workers are affected; employer 6% contributions rise by NT$36-NT$84 a month, or NT$432-NT$1,008 a year."
     }
   ],
   "TZ": [
@@ -6520,6 +6589,13 @@ const NEWS = {
       "source": "Daily News (Tanzania)",
       "pubDate": "2026-08-31",
       "summary": "On 31 August 2026, Minister of State Deus Sangu told Parliament the government is committed to improving retirees' welfare and ensuring pensions are paid on time. He said the National Social Security Fund (NSSF) has been strengthened, improving the processing and payment of benefits, and further measures are being taken so retirees receive their entitlements promptly. He also defended the established benefit-calculation framework (the 'kikokotoo') used across public and private schemes."
+    },
+    {
+      "title": "Tanzania recovers 2.63 billion shillings in unpaid NSSF contributions",
+      "url": "https://allafrica.com/stories/202612010145.html",
+      "source": "AllAfrica (The Guardian Tanzania)",
+      "pubDate": "2026-12-01",
+      "summary": "Tanzania's PCCB and the NSSF recovered 2.63 billion shillings in unpaid contributions from Dar es Salaam employers through a joint review of the contribution submission system between April and September 2026, up 1.09 billion shillings from the previous period. Some employers had deducted contributions from wages without remitting them; NSSF urged use of a 50% penalty waiver expiring 31 December 2026."
     }
   ],
   "UA": [
@@ -6600,6 +6676,13 @@ const NEWS = {
         "source": "Ukrainian National News Agency (UNN)",
         "pubDate": "2026-06-09",
         "summary": "The Cabinet presented a pension-reform concept to the Verkhovna Rada under which a pension comprises a state-funded base part plus an insurance part tied to service length and contributions, with a guaranteed minimum and a narrower gap between minimum and maximum payments; special pensions would gradually shift to professional programmes."
+    },
+    {
+      "title": "Ukraine's PM says full pension reform would need UAH 170 billion a year",
+      "url": "https://unn.ua/en/news/the-pension-reform-requires-approximately-uah-170-billion-in-additional-payments-annually-koretskyi",
+      "source": "Ukrainian National News Agency (UNN)",
+      "pubDate": "2026-11-27",
+      "summary": "Prime Minister Serhii Koretskyi told parliament on 27 November that the government's baseline pension-reform scenario would require about UAH 170 billion in extra payments each year, an unaffordable sum, so it is seeking a phased compromise. The average pension is about UAH 7,273, and one in four pensioners receives less than half that amount."
     }
   ],
   "UG": [
