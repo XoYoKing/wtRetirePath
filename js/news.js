@@ -3366,6 +3366,13 @@ const NEWS = {
       "source": "JBL Mekong",
       "pubDate": "2026-10-28",
       "summary": "The National Social Security Fund issued Notification No. 3135/26 setting the new contributory wage range under Inter-Ministerial Prakas No. 234/26: the minimum rises to 600,000 riel and the ceiling to 1,500,000 riel (from 400,000/1,200,000), applying from November 2026 contributions. Pension contributions remain 2% employer and 2% employee, with the rate scheduled to rise to 4% from October 2027."
+    },
+    {
+      "title": "NSSF explains revised contribution wage bands at December employer workshop",
+      "url": "https://phnompenhpost.com/national/nssf-explains-adjustment-to-contribution-wage-brackets-will-ensure-fund-sustainability",
+      "source": "Phnom Penh Post",
+      "pubDate": "2026-12-02",
+      "summary": "NSSF deputy director-general Heng Sophannarith told a 1 December workshop that raising the contributory wage range from KHR 400,000-1.2 million to KHR 600,000-1.5 million supports fund sustainability and raises retirement and medical benefits without sharply cutting take-home pay. The new bands apply to November 2026 wages, paid in December."
     }
 
   ],
@@ -3878,7 +3885,15 @@ const NEWS = {
       "source": "CNAP Luxembourg",
       "pubDate": "2026-06-01",
       "summary": "Following STATEC's provisional consumer-price result, Luxembourg triggered an index bracket lifting wages, salaries and pensions by 2.5% from 1 June 2026 (index 992.24 points, up from 968.04). Pensions paid at end-May were paid before the release, so the increase is paid retroactively with the July pension. The minimum pension thus rose to €2,436.04/month for a 40-year career from June 2026."
+    },
+    {
+      "title": "Luxembourg employees' chamber proposes 11% minimum-pension rise for 2027",
+      "url": "https://chronicle.lu/category/economics/64007-csl-proposes-raising-luxembourgs-minimum-pension-by-11",
+      "source": "Chronicle.lu",
+      "pubDate": "2026-10-14",
+      "summary": "The CSL wants the minimum pension raised from 90% to 100% of the reference amount from 1 January 2027, lifting the full-career gross floor from EUR 2,436.04 to EUR 2,706.71 a month (+11.1%). It argues even 40 years of insurance leave pensioners below STATEC's EUR 2,724 reference budget; the yearly cost is put at just over EUR 30 million."
     }
+
   ],
   "LV": [
         {
@@ -4043,7 +4058,15 @@ const NEWS = {
       "source": "Morocco Telegraph",
       "pubDate": "2026-10-01",
       "summary": "Multiple sources report that Morocco's Akhannouch government will not ratify a pension reform bill this term, steering the file to the next administration after the 23 September 2026 legislative elections. No discussions have opened on the largest scheme, the Caisse Marocaine des Retraites (CMR), and committees have only 'examined the situation'. Several funds are in continuous reserve depletion, and analysts warn each postponement raises the eventual cost. The October 2026–2031 government programme nonetheless pledged to launch a comprehensive reform, raise the minimum pension toward US$300/month and lift survivor pensions to 100% of the late partner's main pension."
+    },
+    {
+      "title": "Morocco council adopts pension bills: survivor benefits to 100%, minimum to MAD 1,700",
+      "url": "https://en.shabakanews.com/morocco-news/pensions-morocco-government-lekjaa/",
+      "source": "Shabakanews",
+      "pubDate": "2026-12-03",
+      "summary": "The Government Council approved draft laws 067.26 (civil service), 069.26 (CNSS) and 070.26 (RCAR) plus a military decree, effective 1 January 2027. Survivor pensions rise from 50% to 100% of the deceased's pension for about 401,334 people, while the minimum pension starts a staged climb from MAD 1,500/1,000 to MAD 1,700 in 2027 and MAD 3,000 by 2030."
     }
+
   ],
   "MM": [
         {
@@ -4122,6 +4145,13 @@ const NEWS = {
         "source": "Global New Light of Myanmar",
         "pubDate": "2026-05-25",
         "summary": "The Department of Social Welfare called on citizens born before 1 April 1941 (about 150,000 people aged 85+) to register by 31 May 2026 for the 2026-2027 Social Pension, paid twice yearly and, from this year, disbursed through mobile money transfers (KBZ Pay, Wave, AYA Pay)."
+    },
+    {
+      "title": "Myanmar retirees gain PinSinPay agent withdrawals as PPMS re-enrolment expands",
+      "url": "https://www.mmgpmedia.com/static/content/CJ/2026-12-01/1577360089227071488.html",
+      "source": "Myanmar Golden Phoenix",
+      "pubDate": "2026-12-01",
+      "summary": "Myanmar's Pension Department added a PinSinPay app agent channel for pension withdrawals alongside bank branches, mobile agents and account transfers. PayMe Solution is re-enrolling retirees into the Pension Payment and Management System in Naypyidaw, Yangon and Mandalay using Face ID and SMS one-time passwords."
     }
 
   ],
@@ -4202,7 +4232,15 @@ const NEWS = {
       "source": "Mongolia Daily (Robert Ritz)",
       "pubDate": "2026-11-01",
       "summary": "Transfers of a new state-funded base pension to 413,000 retirees began on 1 November 2026, two months ahead of the originally scheduled 1 January 2027 date. Funded from the state budget rather than the Social Insurance Fund, it adds 100,000–300,000 tugrik per month on top of existing pensions for those aged 55 (women) or 60 (men), laying the first tier of the three-tier system."
+    },
+    {
+      "title": "Mongolia's 2027 budget lifts 562,000 pensions by 10% from January",
+      "url": "https://montsame.mn/en/article/Xpk8FedJ18BFceDE3CCm1",
+      "source": "MONTSAME",
+      "pubDate": "2026-11-16",
+      "summary": "Parliament gave final approval to the 2027 budget on 13 November. From 1 January 2027 pensions for 562,000 people rise 10%, the MNT 100,000-300,000 base pension introduced for 430,000 elderly people on 1 November continues, social welfare pensions rise by MNT 168,000 to MNT 600,000 and the caregiving allowance reaches MNT 370,000."
     }
+
   ],
   "MT": [
     {
@@ -4281,9 +4319,14 @@ const NEWS = {
         "source": "MaltaDaily",
         "pubDate": "2026-01-10",
         "summary": "Pensioners received their first 2026 payment at improved rates, with retirement pensioners (78,700) paid EUR 77m covering four weeks including a EUR 10 weekly pension rise; widows gain an extra EUR 3.50 weekly and those born before 1962 get further corrections. The 2026 COLA is EUR 4.66 per week."
+    },
+    {
+      "title": "Malta Budget 2027 adds EUR 10 weekly to pensions and lets spouses transfer contributions",
+      "url": "https://tvmnews.mt/en/news/pensions-to-increase-by-e10-a-week-ni-contributions-can-be-transferred-between-spouses/",
+      "source": "TVM News",
+      "pubDate": "2026-10-26",
+      "summary": "From January 2027 retirement, invalidity, widow's and old-age pensions rise by EUR 10 a week including COLA, and the tax-free pension threshold rises to EUR 37,624. A EUR 13 million measure lets spouses transfer up to 260 social security contributions (five years), expected to give about 3,200 married women a pension in their own right; retirement age and contribution rates stay unchanged."
     }
-
-
 
   ],
   "MX": [
@@ -4449,7 +4492,15 @@ const NEWS = {
       "source": "Sin Chew Daily",
       "pubDate": "2026-08-11",
       "summary": "The Employees Provident Fund said more than 21,100 members have opted for monthly i-Emas withdrawals after age 55 or 60, reflecting growing awareness of stable post-retirement income. EPF also launched a 'retirement target calculator' in the i-Akaun app. The basic retirement savings threshold under the RIA framework was raised to RM390,000, phased in from RM270,000 in 2026 to 2030."
+    },
+    {
+      "title": "40.7% of Malaysian EPF members meet age-based basic savings target, parliament told",
+      "url": "https://ringgitplus.com/en/blog/savings/40-7-of-epf-members-have-reached-basic-savings-for-their-age.html",
+      "source": "RinggitPlus",
+      "pubDate": "2026-12-02",
+      "summary": "Deputy Finance Minister Amir Hamzah told the Dewan Rakyat on 2 December that 40.7% of EPF members had reached the Basic Savings level for their age at September 2026, up from 25.9% in 2022, leaving about six in ten below target. The age-60 target rises from RM270,000 in 2026 to RM300,000 on 1 January 2027, then RM30,000 a year to RM390,000 in 2030."
     }
+
   ],
   "NG": [
     {
@@ -5906,6 +5957,13 @@ const NEWS = {
         "source": "Al Svedalyom",
         "pubDate": "2026-11-06",
         "summary": "The Swedish Pensions Agency confirmed the income and supplementary pension will rise 2.2% from January 2027 while the guarantee pension follows the price base amount up 0.7% (to SEK 59,600); individual amounts appear in the Orange Envelope in mid-January 2027. The premium pension varies with fund performance."
+    },
+    {
+      "title": "Sweden sets 2027 income pension index and balance figure; no surplus payout",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/11/inkomstpensionen-raknas-upp--hojd-pension-for-de-som-har-arbetat/",
+      "source": "Government of Sweden",
+      "pubDate": "2026-11-12",
+      "summary": "The government set the 2027 income index at 236.84 (+3.8%), lifting in-payment income pensions by 2.2% (about SEK 400 a month on SEK 18,500) and the income base amount at SEK 86,600. The balance figure is 1.1472, below the 1.15 threshold, so the new surplus-sharing mechanism is not activated for 2027."
     }
 
   ],
@@ -6763,7 +6821,15 @@ const NEWS = {
         "source": "Government of Uganda Info Hub",
         "pubDate": "2026-07-03",
         "summary": "The Ministry of Public Service launched Establishment Notice No. 3 of 2026, operationalising the Public Service Pension Fund created by the 2025 Act; employer and employee contributions (10% and 5%) start in July 2027, and the public-service wage bill rose to UGX 9.708 trillion for 2026/27."
+    },
+    {
+      "title": "Over 255,000 Ugandan civil servants enrolled in new contributory pension fund",
+      "url": "https://www.theeastafrican.co.ke/uganda/news/national/over-255-000-civil-servants-enrolled-in-new-contributory-pension-scheme-11244034",
+      "source": "The East African",
+      "pubDate": "2026-12-08",
+      "summary": "More than 255,000 civil servants, over 70% of the estimated 360,000 eligible public workers, have been enrolled in the operationalised Public Service Pension Fund. Registrations use the government's Human Capital Management and Integrated Personnel and Payroll Systems, with monthly collections projected above Shs50 billion once salary deductions start in July 2027."
     }
+
   ],
   "US": [
     {
@@ -6929,7 +6995,15 @@ const NEWS = {
       "source": "The Rio Times",
       "pubDate": "2026-10-15",
       "summary": "The Uruguayan government reversed the most contested part of its planned pension overhaul, keeping private pension fund managers (AFAPs) in charge of managing retirement savings and their direct relationship with the 1.7 million affiliates, rather than moving account management to a new state body. Economy Minister Gabriel Oddone said the focus shifts to cutting AFAP commissions, with estimated savings of 5–10% for savers, plus wider foreign-investment options for the funds' about US$25bn in assets."
+    },
+    {
+      "title": "Uruguay voters remove union from BPS workers' seat in November board election",
+      "url": "https://www.riotimesonline.com/uruguay-pension-board-pit-cnt-loses-fines-bill-2026",
+      "source": "The Rio Times",
+      "pubDate": "2026-11-28",
+      "summary": "In the 22 November election for BPS social directors, Lorena Roqueta beat the PIT-CNT candidate for the workers' seat, ending 34 years of union control; the Electoral Court's 27 November final count confirmed the result. ONAJPU's Estela Ovelar narrowly held the retirees' seat by 1,630 votes, and turnout was 81.3%."
     }
+
   ],
   "VN": [
     {
