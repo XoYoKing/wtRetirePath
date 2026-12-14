@@ -345,8 +345,14 @@ const NEWS = {
       "source": "Australian Treasury",
       "pubDate": "2026-08-19",
       "summary": "On 19 August 2026 Assistant Treasurer Daniel Mulino announced a comprehensive reform package responding to the ~A$1 billion Shield and First Guardian collapses that hit almost 12,000 Australians. Measures raise APRA-fund civil penalties from 2,400 to 50,000 penalty units, lift the SMSF levy to $295, and ban unlicensed real-time superannuation communications to curb hawking."
+    },
+    {
+      "title": "Australia proposes four retirement income product reforms, consultation open to January 2027",
+      "url": "https://wisevoter.com/world/au/2026/12/08/government-proposes-retirement-income-rule-changes",
+      "source": "Wisevoter (citing The New Daily)",
+      "pubDate": "2026-12-08",
+      "summary": "Financial Services Minister Daniel Mulino announced four proposed changes to retirement income product rules at the ASFA conference in Melbourne on 8 December, with Treasury consultation closing 14 January 2027: money-back guarantees refunding the initial contribution on death, removing regulatory disadvantages for staged purchases, better recognition of couples, and clarifying how the transfer balance cap interacts with inherited income streams. ASFA says 1.7 million Australians plan to retire within a decade; collective super assets reached almost A$4.77 trillion in June 2026."
     }
-
   ],
   "BD": [
     {
@@ -783,6 +789,13 @@ const NEWS = {
       "source": "Mix Vale",
       "pubDate": "2026-10-02",
       "summary": "On 2 October 2026 the Supreme Federal Court (STF) published the ADI 6309 ruling (6-5) ending the minimum-age thresholds (55/58/60) for special INSS retirement for health-harming work, requiring only the contribution and exposure periods. The court upheld the 60% calculation formula and the ban on converting special to ordinary time after Nov 2019; the vote concluded the plenary on 3 June 2026."
+    },
+    {
+      "title": "Brazil raises 2027 retirement thresholds: minimum age 65/60, pension points 104/94",
+      "url": "https://news.qq.com/rain/a/20261118A09PMW00",
+      "source": "Tencent News (Brazil HR)",
+      "pubDate": "2026-11-18",
+      "summary": "Under 2019 pension reform transition rules, Brazils INSS will tighten early retirement criteria from 1 January 2027: minimum age 65 for men and 60 for women (rising to 62 by 2031), pension points 104 for men and 94 for women (heading to 105/100), with 35 and 30 years of contributions respectively. The 100% toll rule (pedágio) remains, and benefits are based on the full contribution history since July 1994."
     }
   ],
   "BW": [
@@ -958,6 +971,13 @@ const NEWS = {
       "source": "Pension Canada",
       "pubDate": "2026-10-01",
       "summary": "On 1 October 2026 Canada marked the 15th National Seniors Day and the Canada Pension Plan’s 60th anniversary (launched 1966); OAS heads toward its 75th in 2027. OAS rose 1.4% for the Oct-Dec 2026 quarter (the largest quarterly increase of the year, 3.0% over 12 months); CPP was indexed +2.0% in January 2026, with YMPE at CAD 74,600 and YAMPE at 85,000."
+    },
+    {
+      "title": "Canada OAS maximum reaches C$762.50 for Q4 2026; next indexation set for January 2027",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+      "source": "Government of Canada",
+      "pubDate": "2026-10-01",
+      "summary": "Service Canada confirms the maximum Old Age Security pension for October–December 2026 is C$762.50 a month for ages 65–74 and C$838.75 for ages 75+, after a 1.4% quarterly CPI indexation (3.0% year-on-year). The next adjustment, for January–March 2027, will be +0.4% (3.1% year-on-year). Deferring OAS from 65 to 70 raises payments 0.6% a month, up to 36% at age 70."
     }
   ],
   "CH": [
@@ -1218,6 +1238,13 @@ const NEWS = {
       "source": "Ministry of Human Resources and Social Security (Xinhua)",
       "pubDate": "2026-11-12",
       "summary": "Premier Li Qiang chaired the State Council's 22nd themed study session on 12 November 2026 on improving and tightening the multi-tier social security system. The meeting pledged to expand enterprise annuity coverage, raise the attractiveness of the personal pension scheme, steadily advance long-term care insurance, improve social security for flexible workers, and refine nationwide pooling of employee basic pensions, while strengthening fund sustainability and updating related laws."
+    },
+    {
+      "title": "China urges personal pension contributions before 31 December to claim 2026 tax relief",
+      "url": "https://rst.xinjiang.gov.cn/xjrst/c112485/202612/7005986ddfa8450f84c8e7c580e237ba.shtml",
+      "source": "Xinjiang Department of Human Resources and Social Security",
+      "pubDate": "2026-12-01",
+      "summary": "Chinese authorities are urging workers to contribute to the third-pillar personal pension before 31 December to claim 2026 tax relief: annual contributions up to RMB 12,000 are deductible, investment gains are untaxed and withdrawals face a flat 3% tax. Since September 2025 early withdrawal is allowed in six situations beyond retirement. Products now include savings, wealth management, commercial insurance, funds and—since June 2026—savings bonds, with pension funds expanding from 129 to 349 products."
     }
   ],
   "CO": [
@@ -1563,6 +1590,13 @@ const NEWS = {
       "source": "deutschland.de",
       "pubDate": "2026-10-15",
       "summary": "An official overview notes the statutory contribution rate is 18.6% of gross salary in 2026, with tax revenue covering an estimated EUR 127 billion of pension costs. The pension level of 48% is guaranteed by law until 2031, and by 2035 one in four people is expected to be 67 or older. A government-appointed commission proposed 33 measures in June 2026, including a Swedish-style capital-funded supplement rising to 2% of gross pay and linking the retirement age to life expectancy, which could reach 67.5 by 2041."
+    },
+    {
+      "title": "German pensions forecast to rise 4.09% in July 2027; contribution rate seen at 19.8% in 2028",
+      "url": "https://finanzenpro.com/en/rente/rentenerhoehung-2027",
+      "source": "FinanzenPro",
+      "pubDate": "2026-11-18",
+      "summary": "Germanys Pension Insurance Report 2026, adopted by cabinet on 18 November, projects a 4.09% pension increase from 1 July 2027, lifting the pension value from €42.52 to €44.26 and a standard 45-year pension from €1,913 to €1,992. The contribution rate stays at 18.6% in 2027, but the DRV expects 19.8% in 2028 after subsidy cuts. The final figure will be set by government ordinance in spring 2027."
     }
   ],
   "DK": [
@@ -2080,6 +2114,13 @@ const NEWS = {
       "source": "Where We Work",
       "pubDate": "2026-10-14",
       "summary": "The Agirc-Arrco board decided on 14 October to raise all complementary pensions by 1.4% from 1 November 2026, benefiting about 14 million former private-sector employees. The service value rises from EUR 1.4386 to EUR 1.4587 per point, with first payments on 2 November. The increase trails INSEE's roughly 2% inflation forecast and follows a freeze in 2025; the scheme holds more than EUR 90 billion in reserves, about ten months of payments."
+    },
+    {
+      "title": "France weighs 1.8% basic pension rise in 2027 budget as pension tax break narrowed",
+      "url": "https://www.xinouzhou.com/wenzhang/193627-fa-guo-tui-xiu-ren-yuan-ying-lai-hao-xiao-xi-2027nian-ji-chu-yang-lao-jin-you-wang-quan-mian-shang-zhang1-8",
+      "source": "Xin Ou Zhou (citing Europe 1 / Le Parisien)",
+      "pubDate": "2026-12-08",
+      "summary": "French 2027 social security budget talks point to a 1.8% increase in basic pensions from 1 January 2027 for some 17 million retirees, restoring inflation indexation instead of a partial freeze. A 10% income-tax deduction on pensions could however be capped at €1,000. The measure had not been finally adopted as of 8 December, pending the formal finance law."
     }
   ],
   "GB": [
@@ -2166,6 +2207,13 @@ const NEWS = {
     "source": "Linklaters",
     "pubDate": "2026-11-18",
     "summary": "Chancellor John Healey's Autumn Budget 2026 introduced a new Pension Tax Allowance running from 6 April 2027 to 5 April 2030, so pensioners whose total income does not exceed the full new State Pension pay no income tax, with a taper above that level. The budget removed the two-year rule for tax-free death benefits from 28 October 2026, eased the serious ill-health lump-sum test, and confirmed the Pensions Commission final report will appear in February 2027. The 268,000 pounds tax-free lump sum entitlement was left intact."
+    },
+    {
+      "title": "UK Parliament confirms triple lock reform from April 2030; state pension to reach £250.70 a week in 2027",
+      "url": "https://hansard.parliament.uk/commons/2026-10-13/debates/72F06588-BF33-4C21-8542-EE9E1293D7C9/PensionsTripleLock",
+      "source": "UK Parliament (Hansard)",
+      "pubDate": "2026-10-13",
+      "summary": "Work and Pensions Secretary Pat McFadden told the Commons the state pension triple lock will be adjusted from April 2030, rising by the highest of inflation, 2.5% or the amount needed to hold its value relative to average earnings at April 2029, ending the ratchet effect. The current formula stays through 2029; the April 2027 uprating is 3.9%, taking the full new state pension to about £250.70 a week (£13,036 a year)."
     }
   ],
   "GH": [
@@ -2941,6 +2989,13 @@ const NEWS = {
       "source": "SCC Online",
       "pubDate": "2026-10-17",
       "summary": "On 15 October 2026 India's Ministry of Labour and Employment notified an amendment to the Employees' Pension Scheme, 2026, fixing the pensionable wage ceiling at INR 15,000 a month for contribution purposes, deemed effective from 17 September. Separately the mandatory EPF wage ceiling was raised from INR 15,000 to INR 25,000, bringing over 5.1 million additional employees into EPF, EPS and EDLI coverage, with employer EPS contributions at 8.33% capped at INR 2,083 a month."
+    },
+    {
+      "title": "India EPF vs NPS: 8.25% provident fund rate holds as wage ceiling hits Rs 25,000",
+      "url": "https://compliancecheck.co.in/blog/pf-calculator-how-much-epf-will-you-retire-with",
+      "source": "ComplianceCheck India",
+      "pubDate": "2026-10-01",
+      "summary": "Indias EPF interest rate for FY2025-26 stays at 8.25% for a third straight year, and the mandatory provident fund wage ceiling rose from Rs 15,000 to Rs 25,000 a month on 17 September 2026, lifting the maximum mandatory employee contribution from Rs 1,800 to Rs 3,000. Employees and employers each put in 12% of basic plus dearness allowance, with 8.33% of the employer share routed to the Employees Pension Scheme; the NPS remains open to all citizens aged 18–85 with market-linked returns."
     }
   ],
   "IS": [
@@ -3199,6 +3254,13 @@ const NEWS = {
       "source": "Tankiji (citing Bloomberg)",
       "pubDate": "2026-11-06",
       "summary": "The Government Pension Investment Fund reported a JPY 5.25 trillion investment loss (-1.65%) for the July-September 2026 quarter, its first loss in six quarters, driven by a 6.52% drop in foreign bonds that accounted for more than 99% of the loss. Japanese equities gained 3.71%, the only major asset class in positive territory. Assets under management stood at JPY 314.39 trillion at end-September, with allocations near the 25% target across all four asset classes, signalling no major policy portfolio revision."
+    },
+    {
+      "title": "Japan iDeCo contribution ceiling jumps to ¥62,000 a month from December 1; eligibility widened to under 70",
+      "url": "https://finance.biggo.com/news/b920becc-0dbc-474f-be18-6bb83f82bbf7",
+      "source": "BigGo Finance",
+      "pubDate": "2026-12-01",
+      "summary": "A revision to Japans defined contribution pension system took effect on 1 December 2026: for company employees and public servants without a corporate pension the iDeCo monthly cap rises 2.7-fold from ¥23,000 to ¥62,000 (applying to contributions debited from January 2027), the self-employed ceiling goes to ¥75,000, and eligibility widens from under 65 to under 70 via a new Category 5 with transitional access through November 2029. Total participants reached 4,104,979 in October, with an average monthly contribution of ¥16,600."
     }
   ],
   "KE": [
@@ -3460,6 +3522,13 @@ const NEWS = {
       "source": "JaeGyeong Ilbo",
       "pubDate": "2026-10-28",
       "summary": "At a National Assembly pension reform forum on 28 October 2026, analysts said a 21.2% contribution rate would be needed to balance the fund while maintaining the 43% income replacement rate. The National Assembly Budget Office projects the National Pension turning to deficit by 2050 and the reserve fund being depleted by 2069 under the current system. The National Pension Research Institute said in July that the current reform alone cannot resolve depletion concerns and called for additional fiscal stabilisation measures."
+    },
+    {
+      "title": "South Korea national pension contribution rate to rise to 10% in January 2027",
+      "url": "https://en.fnnews.com/news/202612132134488981",
+      "source": "Financial News (Korea)",
+      "pubDate": "2026-12-13",
+      "summary": "South Koreas National Pension contribution rate will rise from 9.5% to 10% on 1 January 2027, the second stage of a reform raising it by 0.5 points a year to 13% by 2033. A worker earning 3 million won a month will pay 150,000 won (up 7,500), while self-employed regional subscribers pay the full 300,000 won (up 15,000). The replacement rate stays at 43%. The government will also cover the first premium for 18-year-olds from January, with over 80,000 advance applicants."
     }
   ],
   "KW": [
@@ -6051,6 +6120,13 @@ const NEWS = {
     "source": "Singapore Ministry of Manpower",
     "pubDate": "2026-11-20",
     "summary": "Singapore's Ministry of Manpower and CPF Board announced on 20 November that over 782,000 eligible citizens born in 1976 or earlier will receive CPF top-ups of up to 1,500 Singapore dollars by 8 December, under a 1.04 billion dollar Budget 2026 measure. Those with retirement savings below 60,000 dollars and a home annual value up to 21,000 dollars get the full amount. Recipients aged 55 and above receive it in their Retirement Account, others in their Special Account, and no application is needed."
+    },
+    {
+      "title": "Singapore reaches super-aged milestone as citizens 65+ hit 21.4%, CPF sustainability in focus",
+      "url": "https://www.zaobao.com.sg/news/singapore/story20261121-10036750",
+      "source": "Zaobao",
+      "pubDate": "2026-11-21",
+      "summary": "Singapores 2026 Population Brief shows citizens aged 65 and above have risen to 21.4%, making it a super-aged society, with falling birth rates set to shrink the workforce. Commentary notes the CPF monthly payout system and government-backed bonds underpin the schemes risk-free returns, while measures such as the December CPF top-up of up to S$1,500 for 782,000 seniors show state support within a market framework."
     }
   ],
   "SI": [
@@ -6916,6 +6992,13 @@ const NEWS = {
     "source": "The Independent",
     "pubDate": "2026-11-16",
     "summary": "The 3.6 percent Social Security cost-of-living adjustment for 2027 will lift average monthly retirement payments most in California, by about 375 dollars, followed by Delaware and Washington, while Montana and North Dakota see the smallest gains below 300 dollars, according to SSA state-level data. Experts caution the rise may not offset housing, healthcare and food costs, and note projections that a key funding source runs dry in 2032, potentially cutting payments by up to 22 percent without intervention."
+    },
+    {
+      "title": "Social Security 2027 COLA fact sheet: benefits up 3.6%, SSI standard to $1,029",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+      "source": "Social Security Administration",
+      "pubDate": "2026-10-14",
+      "summary": "SSA 2027 COLA fact sheet details a 3.6% increase from January 2027: the taxable maximum rises to $192,300, the average retired-worker benefit goes from $2,095 to $2,170 a month, the maximum at full retirement age rises to $4,188, and the federal SSI payment standard goes to $1,029 for individuals and $1,544 for couples."
     }
   ],
   "UY": [
