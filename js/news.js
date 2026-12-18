@@ -172,6 +172,13 @@ const NEWS = {
       "source": "Latin Times",
       "pubDate": "2026-11-04",
       "summary": "ANSES applied a 1.93% mobility increase for November 2026 (Resolution 304/2026, published 28 Oct), lifting the minimum haber to 444,158.46 pesos, with a supplementary 70,000-peso bonus (Decree 1296/2026) bringing the minimum total to 514,158.46 pesos. Economists noted the combined package merely tracks inflation under Decreto 274/2024 and does little to repair retirees’ lost purchasing power, with the bonus unchanged since March 2024."
+    },
+    {
+      "title": "Argentina's ANSES announces December pension schedule and 2.17% increase",
+      "url": "https://jujuyhoy.com/anses-announces-december-payment-schedule-and-updated-amounts-for-retirees-and-pensioners",
+      "source": "Jujuy Hoy",
+      "pubDate": "2026-12-04",
+      "summary": "ANSES confirmed on 4 December 2026 that pensions rise 2.17% in December under the Decree 274/2024 mobility formula based on October CPI, lifting the minimum from ARS 444,158.46 to 453,796.70. With a half-year bonus of 226,898.35 and a 70,000 extraordinary bonus, the minimum totals 750,695.05 gross. Decree 1432/2026 sets proportional bonus rules, and three further monthly rises are due in January, February and March 2027."
     }
   ],
   "AT": [
@@ -1855,6 +1862,13 @@ const NEWS = {
       "source": "Arab Finance",
       "pubDate": "2026-10-22",
       "summary": "NOSI chairman Gamal Awad announced at Egypt Forum 2026 that the minimum monthly pension will rise from EGP 1,755 to EGP 2,080 in January 2027, benefiting about 380,000 retirees who completed at least 15 years of contributions at the minimum insured wage, out of roughly 11.5 million pensioners and beneficiaries."
+    },
+    {
+      "title": "Egypt begins December pension payments to 11.5 million as 15% rise takes effect",
+      "url": "https://akhbar.com/en/brief/egypt-raises-pensions-15-for-11-5-million-beneficiaries",
+      "source": "Akhbar Al Youm",
+      "pubDate": "2026-12-01",
+      "summary": "Egypt's National Social Insurance Authority began disbursing December 2026 pensions on 1 December to about 11.5 million pensioners and beneficiaries via ATMs, post offices, banks and e-wallets. A 15% increase approved by presidential decree from 1 July costs roughly EGP 70 billion a year, with a maximum rise of EGP 2,505. Separately, the private-sector minimum wage is set to rise from EGP 7,000 to 8,500 in January 2027."
     }
   ],
   "ES": [
@@ -1941,6 +1955,13 @@ const NEWS = {
     "source": "Spain Ministry of Inclusion",
     "pubDate": "2026-11-13",
     "summary": "Spain's Council of Ministers approved an agreement on 13 November to urgently process the Royal Decree on Maintaining Pension Purchasing Power, starting the 2027 revaluation. Under Law 21/2021 the increase equals average CPI between December 2025 and November 2026, with the figure due on 27 November and expected near 3.6 percent; minimum and non-contributory pensions will rise faster. The government reported the average retirement pension has climbed 44.5 percent since 2018 to 1,576 euros, while the reserve fund has recovered above 20 billion euros."
+    },
+    {
+      "title": "Spain approves 3.5% pension revaluation for 2027, raising minimums by up to 14.2%",
+      "url": "https://www.lamoncloa.gob.es/lang/en/gobierno/councilministers/Paginas/2026/20261215-council-press-conference.aspx",
+      "source": "La Moncloa (Government of Spain)",
+      "pubDate": "2026-12-15",
+      "summary": "The Council of Ministers approved a Royal Decree-Law raising contributory and civil-service pensions by 3.5% from 1 January 2027, in line with average CPI between December 2025 and November 2026. Minimum pensions rise about 8.8% and up to 14.2% for certain categories, non-contributory pensions and the Minimum Basic Income by 14.1%; nearly 12.8 million payments are adjusted for more than 11.7 million pensioners, about 774.5 euros more a year for the average retirement pension."
     }
   ],
   "FI": [
@@ -2731,6 +2752,13 @@ const NEWS = {
       "source": "MAM Corporate Solutions",
       "pubDate": "2026-10-28",
       "summary": "Indonesia's Law No. 27 of 2026 on manpower protection took effect on 28 October 2026, revoking the 2003 Manpower Law. For private employees the retirement age is now set by employment contracts, company regulations or collective agreements. The state pension (JP) starts at 59 from January 2025 and 60 from 2028 after 15 years of contributions, while old-age savings (JHT) are paid from the documented retirement age or 56. The JP wage ceiling rose to IDR 11,086,300 in March 2026."
+    },
+    {
+      "title": "Indonesia's BPJS allows JHT withdrawals up to IDR 15 million via mobile app",
+      "url": "https://aktualita.co/en/national/bpjs-ketenagakerjaan-december-2026-balance-withdrawal",
+      "source": "Aktualita",
+      "pubDate": "2026-12-10",
+      "summary": "In December 2026 BPJS Ketenagakerjaan members can check balances and withdraw up to IDR 15 million from old-age savings (JHT) through the JMO mobile application, with claims processed in five days once documents are complete. Members with balances above that limit can apply via the Lapak Asik service or branch offices. Workers enrolled for at least ten years may make partial withdrawals of up to 10% for retirement preparation or 30% for housing."
     }
   ],
   "IE": [
@@ -4134,8 +4162,14 @@ const NEWS = {
       "source": "Shabakanews",
       "pubDate": "2026-12-03",
       "summary": "The Government Council approved draft laws 067.26 (civil service), 069.26 (CNSS) and 070.26 (RCAR) plus a military decree, effective 1 January 2027. Survivor pensions rise from 50% to 100% of the deceased's pension for about 401,334 people, while the minimum pension starts a staged climb from MAD 1,500/1,000 to MAD 1,700 in 2027 and MAD 3,000 by 2030."
+    },
+    {
+      "title": "Morocco's House of Councillors approves three pension bills, minimum pension to MAD 1,700",
+      "url": "https://www.moroccomedianews.ma/en/2026/12/moroccan-councillors-committee-backs-mad-1700-minimum-pension-and-full-pensions-for-widows",
+      "source": "Morocco Media News",
+      "pubDate": "2026-12-15",
+      "summary": "On 15 December 2026 Morocco's House of Councillors unanimously approved three draft laws (067.26 civil pensions, 069.26 CNSS social security, 070.26 RCAR) setting the minimum pension at MAD 1,700 from 2027, rising gradually to MAD 3,000 by 2031, and allowing a widow who is the sole beneficiary to receive 100% of the deceased spouse's pension. The minimum service for a minimum pension falls from ten to five years; about MAD 10.6 billion is earmarked in the 2027 Finance Law."
     }
-
   ],
   "MM": [
         {
@@ -4482,6 +4516,13 @@ const NEWS = {
     "source": "Amafore",
     "pubDate": "2026-11-10",
     "summary": "At the Amafore 2026 meeting on 10 November, Mexico's Finance Secretary Edgar Amador said infrastructure and pension savings are natural partners and invited AFOREs to invest retirement savings in Plan Mexico and infrastructure projects on a voluntary basis, subject to financial, legal, operational and risk assessments. AFORE assets exceed 9 trillion pesos, about 57 percent of them from investment returns. CONSAR said retirement-system resources financing Mexican firms and strategic projects reach 2.3 trillion pesos, including over 1 trillion in national infrastructure."
+    },
+    {
+      "title": "Mexico's CONSAR tightens Afore transfer rules with SMS confirmation and identity checks",
+      "url": "https://atlas.pimlicosolutions.com/news/mexico-s-consar-adds-sms-confirmation-and-identity-checks-to-afore-transfers-mxd0qxms",
+      "source": "Atlas by Pimlico",
+      "pubDate": "2026-12-03",
+      "summary": "CONSAR published amendments to the Retirement Savings System Operations Rules in the Official Gazette on 3 December 2026, requiring receiving Afores to verify that a worker's email and mobile match the national SAR database, obtain a SAR electronic signature and send a single-use SMS confirmation link. Workers have four business days to cancel; improper transfers must be fully refunded with commissions and lost returns. The rules take effect 60 business days after publication."
     }
   ],
   "MY": [
@@ -4655,6 +4696,13 @@ const NEWS = {
       "source": "AllAfrica / Daily Trust",
       "pubDate": "2026-11-12",
       "summary": "PenCom said President Tinubu activated the statutory minimum pension guarantee, lifting eligible Contributory Pension Scheme retirees below N52,500 to that floor. Of 173,209 beneficiaries, 54% are private-sector retirees, 34% federal and 12% state. The N400bn Pension Protection Fund (N350bn federal, N50bn industry) must be joined by state contributions before state retirees qualify."
+    },
+    {
+      "title": "Nigeria unveils Pension Reform Bill 2026 to expand CPS coverage and raise employer rate",
+      "url": "https://www.wtwco.com/en-gb/insights/2026/11/nigeria-proposed-major-reforms-of-the-pension-system",
+      "source": "WTW",
+      "pubDate": "2026-11-15",
+      "summary": "Nigeria's PenCom has begun reviewing the Pension Reform Act 2014 and drafted a Pension Reform Bill 2026 that would make CPS participation mandatory for private employers with three or more workers, raise employer contributions from 10% to 12% (total 18% to 20%) and fine unremitted contributions by 6% per month. PenCom says CPS assets grew 51% in two years to 11.32 million members, only 12% of the labour force, with just eight of 36 states fully compliant."
     }
   ],
   "NL": [
@@ -5257,8 +5305,14 @@ const NEWS = {
       "source": "Manila Bulletin",
       "pubDate": "2026-11-13",
       "summary": "SSS net income for January-September 2026 dropped to P62.7bn from P93.9bn, while benefit payments rose 19% to P266.3bn and total expenses 26% to P315.9bn, reflecting the early second-tranche 10% retirement/disability and 5% survivor pension increases from June. Total assets nonetheless reached a record P1.39 trillion at end-September."
+    },
+    {
+      "title": "SSS releases PHP 45.26 billion in 13th-month and December pensions to 4.1 million",
+      "url": "https://www.sss.gov.ph/news-and-updates/sss-13th-month-december-pensions-2026",
+      "source": "Social Security System (Philippines)",
+      "pubDate": "2026-11-27",
+      "summary": "The Philippine SSS said on 27 November 2026 it will credit PHP 45.26 billion in 13th-month and December pensions to over 4.1 million pensioners in two batches on 1 and 4 December. The payout is higher than in 2025 following the second tranche of pension increases under the Pension Reform Program implemented in June 2026, which raised retirement and disability pensions 10% and survivor pensions 5%."
     }
-
   ],
   "PK": [
     {
@@ -5430,6 +5484,13 @@ const NEWS = {
       "source": "Digital Nexus",
       "pubDate": "2026-11-13",
       "summary": "The draft 2027 budget assumes 3.96% pension and disability indexation from 1 March, lifting the minimum benefit from PLN 1,978.49 to PLN 2,056.84 gross; about PLN 19bn is earmarked for indexation and PLN 32.1bn for 13th/14th pensions. From January 2027 the second widow-pension component rises from 15% to 25% of the second benefit; the final rate depends on GUS data due in early 2027."
+    },
+    {
+      "title": "Poland's Sejm passes 2027 budget with PLN 51 billion for pension indexation and bonuses",
+      "url": "https://finance.biggo.com/news/52fed4bf-2fa4-46c1-b81d-fdcc56701756",
+      "source": "BigGo Finance",
+      "pubDate": "2026-12-04",
+      "summary": "Poland's Sejm passed the 2027 budget allocating PLN 19 billion for pension indexation and over PLN 32 billion for the 13th and 14th pensions, more than PLN 51 billion in total support for seniors. Indexation is forecast at up to 3.96%, lifting the minimum pension above PLN 2,050 gross and the average toward PLN 4,500; the statistical pensioner gains about PLN 2,100 gross a year. Final figures will be confirmed in February 2027."
     }
   ],
   "PT": [
@@ -6386,6 +6447,13 @@ const NEWS = {
       "source": "The Nation Thailand",
       "pubDate": "2026-10-17",
       "summary": "At the IMF-World Bank Annual Meetings in Bangkok on 17 October, Thailand's Government Pension Fund secretary-general Soraphol Tulayasathien urged larger, independently governed pension funds that put retirees first, plus shared investment platforms and targeted incentives for women and informal workers. The GPF, founded after the 1997 crisis, serves about 1.3 million civil servants and manages roughly USD 45 billion split broadly evenly between domestic and global assets, and is seeking legal changes to allow more global diversification of its reserve fund."
+    },
+    {
+      "title": "Thailand publishes CARE pension formula in Royal Gazette, effective September 2027",
+      "url": "https://www.taihuaribao.com/topic/928",
+      "source": "Thai Chinese News",
+      "pubDate": "2026-12-05",
+      "summary": "Thailand's Labour Ministry regulation replacing the last-60-months-average (FAE) pension formula with the Career Average Revalued Earnings (CARE) formula was published in the Royal Gazette on 5 December 2026 and takes effect 1 September 2027, with a minimum monthly benefit of 720 baht. Past wages are revalued into pension points; existing pensions are not cut and those eligible within five years receive declining compensation. The Cabinet also approved a GPF amendment bill on 21 November."
     }
   ],
   "TN": [
@@ -7085,8 +7153,14 @@ const NEWS = {
       "source": "The Rio Times",
       "pubDate": "2026-11-28",
       "summary": "In the 22 November election for BPS social directors, Lorena Roqueta beat the PIT-CNT candidate for the workers' seat, ending 34 years of union control; the Electoral Court's 27 November final count confirmed the result. ONAJPU's Estela Ovelar narrowly held the retirees' seat by 1,630 votes, and turnout was 81.3%."
+    },
+    {
+      "title": "Uruguay executive sends detailed age-60 early-retirement bill to Congress committee",
+      "url": "https://www.gro.com.uy/en/single-post/early-retirement-at-60-in-uruguay-what-the-bill-proposes",
+      "source": "GRO Consultores",
+      "pubDate": "2026-12-07",
+      "summary": "On 7 December 2026 Uruguay's Executive Branch presented a bill creating an early-retirement option at age 60 for workers with 30 actual years of service, tabled before a special House committee. The benefit accrues at 1.20% per service year at 60 rising to 1.50% at 65 (36%-45% replacement over 30 years), cannot be combined with paid work, and shrinks the solidarity supplement the earlier a worker retires. The normal age stays at 65."
     }
-
   ],
   "VN": [
     {
@@ -7258,6 +7332,13 @@ const NEWS = {
       "source": "The National",
       "pubDate": "2026-11-21",
       "summary": "The Pension Funds Adjudicator proposed raising the annual levy from R12.46 to R16.84 per member for 2027/28, with a R189m budget against R121m this year. Complaints reached 13,041 in 2025/26, up 26%, with 3,864 added since the two-pot system began. FSCA data show 16,556 employers had defaulted on contributions by 28 February 2026, leaving about R8.3bn unpaid and affecting roughly 590,000 members."
+    },
+    {
+      "title": "South Africa's reserve bank flags persistent pension fund net outflows after two-pot reform",
+      "url": "https://dailyinvestor.com/finance/167927/south-africans-are-taking-more-money-out-of-their-retirement-funds-than-they-are-putting-in",
+      "source": "Daily Investor",
+      "pubDate": "2026-11-30",
+      "summary": "The South African Reserve Bank's Financial Stability Review published in November 2026 found that retirement fund contributions stayed below benefits and withdrawals from 2023 to 2025, with the contributions-to-benefits ratio under 100% for three years and widening after the two-pot reform. The FSCA launched a Know Your Rights campaign urging members to weigh the tax and preservation consequences of withdrawals before accessing savings pots."
     }
   ]
 };
